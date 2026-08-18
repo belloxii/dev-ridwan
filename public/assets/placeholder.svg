@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#E8E8EE"/>
+  <g stroke="#B9B9C6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="490" y="245" width="220" height="170" rx="18"/>
+    <circle cx="550" cy="297" r="20"/>
+    <path d="M498 371 l70 -58 l58 48 l38 -28 l46 42"/>
+  </g>
+  <text x="50%" y="475" font-family="ui-sans-serif,system-ui,sans-serif" font-size="34" font-weight="600" fill="#8C90A0" text-anchor="middle">No image yet</text>
+</svg>

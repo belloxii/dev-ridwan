@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="g448" x1="0" y1="0" x2="800" y2="600" gradientTransform="rotate(246 400 300)">
+      <stop offset="0" stop-color="#634EF1"/>
+      <stop offset="0.55" stop-color="#8B7AFF"/>
+      <stop offset="1" stop-color="#E1486A"/>
+    </linearGradient>
+    <filter id="b448" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="27"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#g448)"/>
+  <g filter="url(#b448)"><circle cx="436" cy="369" r="288" fill="#634EF1" opacity="0.35"/><circle cx="98" cy="33" r="273" fill="#8B7AFF" opacity="0.29"/><circle cx="640" cy="460" r="255" fill="#E1486A" opacity="0.33"/><circle cx="281" cy="386" r="303" fill="#634EF1" opacity="0.20"/><circle cx="491" cy="102" r="145" fill="#8B7AFF" opacity="0.34"/></g>
+  <line x1="0" y1="442" x2="800" y2="532" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/><line x1="0" y1="544" x2="800" y2="115" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/><line x1="0" y1="556" x2="800" y2="522" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/>
+  <rect width="800" height="600" fill="#000000" opacity="0.06"/>
+  
+</svg>
