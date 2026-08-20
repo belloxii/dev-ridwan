@@ -194,6 +194,9 @@ function InfoBlock({
 }
 
 function ListBlock({ icon, title, items }: { icon: string; title: string; items: string[] }) {
+  // A project with nothing real to say under a heading shows no heading, rather
+  // than an empty one. This is what lets these arrays be left genuinely empty.
+  if (items.length === 0) return null;
   return (
     <div>
       <SubHeading icon={icon}>{title}</SubHeading>

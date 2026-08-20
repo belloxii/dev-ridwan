@@ -1,52 +1,206 @@
 import type { Project } from "@/lib/types";
 
 /**
- * Sample project data. SkillHub and Wale use the concepts you provided;
- * the rest are clearly-labelled placeholder projects to fill out the
- * showcase. Replace freely — the UI renders entirely from this array.
+ * Real projects.
+ *
+ * Copy here is drawn from what each live site actually states — its own headline,
+ * meta description, and the summaries on invo.com.ng. Where a site doesn't
+ * evidence something (measurable results, lessons), the array is left empty
+ * rather than filled with something plausible; `ListBlock` in ProjectDetail
+ * omits empty sections.
+ *
+ * The `role` line on each entry says how the project relates to you, not a job
+ * title — set those to your actual roles.
+ *
+ * Gallery `alt` and `caption` describe what each committed screenshot actually
+ * shows, so re-running `scripts/capture-shots.mjs` after a site redesign means
+ * re-checking these too — a caption that no longer matches its image is worse
+ * than no caption.
  */
 export const projects: Project[] = [
   {
+    slug: "invo",
+    name: "INVO Technologies",
+    tagline: "Personalizing the Web, One User at a Time.",
+    description:
+      "A software company building intelligent, scalable, user-centric digital solutions for businesses and institutions across Nigeria and beyond — and the umbrella the products below ship under.",
+    category: ["Product", "Web App"],
+    status: "launched",
+    date: "2026",
+    cover: "/assets/shots/invo-cover.png",
+    coverAlt: "The INVO Technologies homepage",
+    problem:
+      "Software sold to Nigerian businesses and institutions is often rigid, generic, and built for a level of digital literacy its actual users don't have — so it gets bought, then worked around.",
+    solution:
+      "INVO builds to a stated principle: digital experiences should adapt to people, not the other way around. In practice that means AI-driven personalization, modular dashboards that differ by user type, and inclusive UX aimed at users across varying digital literacy levels.",
+    role: "My company — the umbrella for the products below.",
+    tech: [
+      "React",
+      "Node.js",
+      "Spring Boot",
+      "PostgreSQL",
+      "REST APIs",
+      "GraphQL",
+      "Tailwind CSS",
+      "D3.js",
+    ],
+    challenges: [],
+    results: [
+      "COOPR8 delivered and live.",
+      "Five further products listed on the site — two in progress, three marked coming soon.",
+    ],
+    lessons: [],
+    gallery: [
+      {
+        src: "/assets/shots/invo-1.png",
+        alt: "The Our Partners row on invo.com.ng, showing Paystack, COOPR8, Ilorin Innovation Hub and the Kwara State Government",
+        caption: "Partners",
+      },
+      {
+        src: "/assets/shots/invo-2.png",
+        alt: "Service cards for data-driven dashboards, cloud-ready APIs and mobile optimisation, above the start of the projects grid",
+        caption: "Services, then the projects",
+      },
+      {
+        src: "/assets/shots/invo-3.png",
+        alt: "Project cards marked Coming Soon — an e-commerce platform, a hospital management system and an analytics dashboard — above the contact form",
+        caption: "What's next",
+      },
+    ],
+    links: [{ label: "Visit invo.com.ng", url: "https://www.invo.com.ng/", icon: "Globe" }],
+    tags: ["#INVO", "#Software", "#Nigeria"],
+    featured: true,
+  },
+  {
+    slug: "coopr8",
+    name: "COOPR8",
+    tagline: "The Smarter Way to Run Your Cooperative Society.",
+    description:
+      "A cooperative society management platform handling member registration, savings, loans and shares, with Paystack payments and role-based access.",
+    category: ["Product", "Web App"],
+    status: "launched",
+    date: "2026",
+    cover: "/assets/shots/coopr8-cover.png",
+    coverAlt: "The COOPR8 homepage",
+    problem:
+      "Cooperative societies run on savings, loans and shares that are still tracked in ledgers and spreadsheets — slow to reconcile, hard to audit, and impossible for members to see into.",
+    solution:
+      "COOPR8 puts the whole cycle in one system: member registration, savings, loans and shares, with Paystack handling payments and role-based access separating what an executive, a clerk and a member can each do.",
+    role: "Delivered under INVO Technologies.",
+    tech: ["React", "Paystack", "PWA", "Vercel"],
+    challenges: [],
+    results: ["Listed as delivered on invo.com.ng — the platform is live."],
+    lessons: [],
+    gallery: [
+      {
+        src: "/assets/shots/coopr8-1.png",
+        alt: "COOPR8's key features — member management, loan application and approval, repayment tracking, savings, shares and an admin dashboard",
+        caption: "The six core modules",
+      },
+      {
+        src: "/assets/shots/coopr8-2.png",
+        alt: "Cards for notifications and alerts and for responsive design, above the How to Get Started section",
+        caption: "Notifications & alerts",
+      },
+      {
+        src: "/assets/shots/coopr8-3.png",
+        alt: "The three getting-started steps — visit the platform, try the demo, request onboarding — above the closing call to action",
+        caption: "Getting started",
+      },
+    ],
+    links: [{ label: "View Live Project", url: "https://coopr8.invo.com.ng/", icon: "ExternalLink" }],
+    tags: ["#COOPR8", "#FinTech", "#Delivered"],
+    featured: true,
+  },
+  {
+    slug: "invo-data",
+    name: "Invo Data",
+    tagline: "Instant mobile data & bill payment in Nigeria.",
+    description:
+      "A VTU platform for buying data bundles and airtime and paying electricity and cable TV bills instantly — MTN, Airtel, Glo and 9mobile, plus DStv and GOtv.",
+    category: ["Product", "Web App"],
+    status: "launched",
+    date: "2026",
+    cover: "/assets/shots/invo-data-cover.png",
+    coverAlt: "The Invo Data homepage — “Instant Data & Bills Payment Made Simple”",
+    problem:
+      "Topping up data or settling an electricity or cable bill in Nigeria means juggling separate apps, USSD strings and bank portals, at rates that vary by where you buy.",
+    solution:
+      "One place for all of it: data bundles and airtime across the four networks, electricity and cable TV bills, delivered instantly and priced to compete — plus a reseller tier with wholesale pricing and an API, for people who want to run their own data business on top of it.",
+    role: "An INVO Technologies product.",
+    tech: ["React", "Vite", "Cloudflare"],
+    challenges: [],
+    results: [],
+    lessons: [],
+    gallery: [
+      {
+        src: "/assets/shots/invo-data-1.png",
+        alt: "The Invo Data services row — buy data, buy airtime, electricity bills and cable TV",
+        caption: "The four services",
+      },
+      {
+        src: "/assets/shots/invo-data-2.png",
+        alt: "Why Choose Us cards: secure and reliable, instant delivery, best rates and 24/7 support",
+        caption: "The pitch",
+      },
+      {
+        src: "/assets/shots/invo-data-3.png",
+        alt: "The Become a Reseller panel, listing wholesale pricing, API integration, a dedicated account manager and marketing support",
+        caption: "Reseller programme",
+      },
+    ],
+    links: [{ label: "View Live Project", url: "https://data.invo.com.ng/", icon: "ExternalLink" }],
+    tags: ["#InvoData", "#VTU", "#Nigeria"],
+    featured: true,
+  },
+  {
     slug: "skillhub",
     name: "SkillHub",
-    tagline: "Learning, mentorship & skill exchange in one place.",
+    tagline: "Learn, Teach, Barter & Monetize Expertise.",
     description:
-      "A platform that makes learning, mentorship and skill exchange easier by connecting people with useful knowledge and practical learning opportunities.",
+      "An all-in-one ecosystem connecting ambitious learners, verified mentors, peer skill swappers and physical Knowledge Hubs — learn online or locally, collaborate on real projects, and manage secure payouts with escrow protection.",
     category: ["Product", "AI", "Web3"],
     status: "building",
     date: "2026",
-    cover: "/assets/project-skillhub.svg",
-    coverAlt: "SkillHub cover artwork",
+    cover: "/assets/shots/skillhub-cover.png",
+    coverAlt: "The SkillHub homepage, beside a sample verified-mentor card",
     problem:
       "Access to practical skills and mentorship is uneven. People who want to learn often can't find the right guidance, and people with knowledge lack a simple way to share it and be recognised for it.",
     solution:
-      "SkillHub connects learners with mentors and peers around specific, practical skills — pairing structured learning paths with real mentorship and a lightweight way to exchange knowledge for knowledge.",
+      "SkillHub connects learners with mentors and peers around specific, practical skills: paid 1-on-1 sessions, zero-fee skill swaps matched by AI, Gemini-generated learning roadmaps, and bookable physical hubs — with payments held in escrow until both sides have delivered.",
     role: "Founder & lead builder — product direction, architecture, and front-to-back implementation.",
-    tech: ["React", "Next.js", "Spring Boot", "PostgreSQL", "AI assistance"],
+    tech: ["React", "Vite", "Gemini", "Spring Boot", "PostgreSQL"],
     challenges: [
       "Designing a matching model that feels helpful rather than transactional.",
       "Keeping onboarding light while still capturing enough to make good matches.",
       "Balancing a Web3 skill-exchange layer without adding friction for everyday users.",
     ],
-    results: [
-      "Working prototype of the core learn ↔ mentor loop.",
-      "A repeatable structure for turning a skill into a guided path.",
-    ],
+    results: ["A live alpha, publicly reachable at skillhub-alpha.vercel.app."],
     lessons: [
       "The matching logic matters less than the quality of the first conversation it creates.",
       "Removing steps from onboarding did more for engagement than any single feature.",
     ],
     gallery: [
-      { src: "/assets/project-skillhub-1.svg", alt: "SkillHub dashboard concept", caption: "Learner dashboard" },
-      { src: "/assets/project-skillhub-2.svg", alt: "SkillHub mentorship view", caption: "Mentorship matching" },
-      { src: "/assets/project-skillhub-3.svg", alt: "SkillHub skill path", caption: "Guided skill path" },
+      {
+        src: "/assets/shots/skillhub-1.png",
+        alt: "SkillHub's feature grid — mentorship marketplace, zero-fee skill swap, AI learning roadmap, knowledge hub discovery, escrow protection and wallet payouts",
+        caption: "The feature set",
+      },
+      {
+        src: "/assets/shots/skillhub-2.png",
+        alt: "A table comparing SkillHub's 1-on-1 mentorship, pay-per-session pricing and escrow wallet against traditional courses, above the safety and verification section",
+        caption: "Versus traditional courses",
+      },
+      {
+        src: "/assets/shots/skillhub-3.png",
+        alt: "The frequently asked questions section, open on how skill swapping works without money",
+        caption: "FAQs",
+      },
     ],
     links: [
-      { label: "View Live Project", url: "#", icon: "ExternalLink" },
-      { label: "View Source", url: "#", icon: "Github" },
+      { label: "Try the prototype", url: "https://skillhub-alpha.vercel.app/", icon: "ExternalLink" },
     ],
     tags: ["#SkillHub", "#EdTech", "#Building"],
-    featured: true,
   },
   {
     slug: "wale",
@@ -69,10 +223,7 @@ export const projects: Project[] = [
       "Verifying listings without slowing down how quickly they can go live.",
       "Designing search that works for people who don't know exact areas yet.",
     ],
-    results: [
-      "Discovery flow prototype with map + list browsing.",
-      "A listing model that surfaces total cost, not just rent.",
-    ],
+    results: [],
     lessons: [
       "Trust is the product — verification is a feature people feel before they can name it.",
     ],
@@ -81,119 +232,8 @@ export const projects: Project[] = [
       { src: "/assets/project-wale-2.svg", alt: "Wale listing detail", caption: "Transparent listing" },
       { src: "/assets/project-wale-3.svg", alt: "Wale onboarding", caption: "Renter onboarding" },
     ],
-    links: [
-      { label: "View Live Project", url: "#", icon: "ExternalLink" },
-      { label: "View Source", url: "#", icon: "Github" },
-    ],
+    // No public URL yet, so no link buttons at all rather than a dead "#".
+    links: [],
     tags: ["#Wale", "#PropTech", "#Nigeria"],
-    featured: true,
-  },
-  {
-    slug: "atlas",
-    name: "Atlas (sample)",
-    tagline: "A personal knowledge assistant.",
-    description:
-      "A placeholder AI project: a personal assistant that organises notes, links and ideas into a searchable, connected knowledge map.",
-    category: ["AI", "Experiment"],
-    status: "exploring",
-    date: "2025",
-    cover: "/assets/project-atlas.svg",
-    coverAlt: "Atlas cover artwork",
-    problem: "Ideas and references pile up faster than they can be organised or recalled.",
-    solution:
-      "Atlas uses AI to connect related notes automatically and answer questions across everything you've saved.",
-    role: "Solo experiment — exploring AI-assisted retrieval and agent workflows.",
-    tech: ["Next.js", "Vector search", "LLM APIs", "TypeScript"],
-    challenges: ["Keeping AI suggestions relevant without being noisy."],
-    results: ["Prototype exploring automatic note linking."],
-    lessons: ["Good retrieval beats a bigger model for this kind of tool."],
-    gallery: [
-      { src: "/assets/project-atlas-1.svg", alt: "Atlas graph view", caption: "Knowledge graph" },
-      { src: "/assets/project-atlas-2.svg", alt: "Atlas search", caption: "Ask across notes" },
-      { src: "/assets/project-atlas-3.svg", alt: "Atlas capture", caption: "Quick capture" },
-    ],
-    links: [{ label: "View Source", url: "#", icon: "Github" }],
-    tags: ["#AI", "#Experiment", "#Sample"],
-  },
-  {
-    slug: "loop",
-    name: "Loop (sample)",
-    tagline: "Habit & learning streak tracker.",
-    description:
-      "A placeholder web app for tracking learning habits and building consistent streaks with gentle nudges.",
-    category: ["Web App", "Experiment"],
-    status: "launched",
-    date: "2025",
-    cover: "/assets/project-loop.svg",
-    coverAlt: "Loop cover artwork",
-    problem: "Consistency is the hardest part of learning something new.",
-    solution: "Loop turns learning goals into small daily loops with visible progress and streaks.",
-    role: "Design + build — a weekend project to test an idea.",
-    tech: ["React", "Local-first storage", "PWA"],
-    challenges: ["Making streaks motivating rather than stressful."],
-    results: ["Shipped a small, self-contained PWA."],
-    lessons: ["Forgiving streaks keep people longer than strict ones."],
-    gallery: [
-      { src: "/assets/project-loop-1.svg", alt: "Loop dashboard", caption: "Streak dashboard" },
-      { src: "/assets/project-loop-2.svg", alt: "Loop goal", caption: "Daily loop" },
-      { src: "/assets/project-loop-3.svg", alt: "Loop stats", caption: "Progress over time" },
-    ],
-    links: [
-      { label: "View Live Project", url: "#", icon: "ExternalLink" },
-      { label: "View Source", url: "#", icon: "Github" },
-    ],
-    tags: ["#WebApp", "#Sample"],
-  },
-  {
-    slug: "signal",
-    name: "Signal (sample)",
-    tagline: "Web3 micro-reputation for communities.",
-    description:
-      "A placeholder Web3 experiment exploring lightweight, portable reputation for online communities.",
-    category: ["Web3", "Experiment"],
-    status: "idea",
-    date: "2026",
-    cover: "/assets/project-signal.svg",
-    coverAlt: "Signal cover artwork",
-    problem: "Reputation earned in one community rarely travels to another.",
-    solution: "Signal explores portable, user-owned reputation signals that people carry between communities.",
-    role: "Concept & prototype — exploring the idea and its trade-offs.",
-    tech: ["Solidity (concept)", "Next.js", "Wallet auth"],
-    challenges: ["Avoiding reputation becoming a popularity contest."],
-    results: ["Early concept and interface exploration."],
-    lessons: ["Portable reputation is as much a social problem as a technical one."],
-    gallery: [
-      { src: "/assets/project-signal-1.svg", alt: "Signal profile", caption: "Portable profile" },
-      { src: "/assets/project-signal-2.svg", alt: "Signal badges", caption: "Earned signals" },
-      { src: "/assets/project-signal-3.svg", alt: "Signal graph", caption: "Trust graph" },
-    ],
-    links: [{ label: "View Source", url: "#", icon: "Github" }],
-    tags: ["#Web3", "#Sample"],
-  },
-  {
-    slug: "mesh",
-    name: "Mesh (sample)",
-    tagline: "Local maker community platform.",
-    description:
-      "A placeholder product concept for connecting local makers, builders and creators to collaborate on projects.",
-    category: ["Product", "Web App"],
-    status: "idea",
-    date: "2024",
-    cover: "/assets/project-mesh.svg",
-    coverAlt: "Mesh cover artwork",
-    problem: "Local builders often don't know who else is building near them.",
-    solution: "Mesh maps local makers and the projects they're open to collaborating on.",
-    role: "Concept & product design.",
-    tech: ["React", "Maps", "REST APIs"],
-    challenges: ["Reaching critical mass in a single locality first."],
-    results: ["Concept and early interface sketches."],
-    lessons: ["Community products live or die on the first fifty people."],
-    gallery: [
-      { src: "/assets/project-mesh-1.svg", alt: "Mesh map", caption: "Local map" },
-      { src: "/assets/project-mesh-2.svg", alt: "Mesh profile", caption: "Maker profile" },
-      { src: "/assets/project-mesh-3.svg", alt: "Mesh projects", caption: "Open collaborations" },
-    ],
-    links: [{ label: "View Source", url: "#", icon: "Github" }],
-    tags: ["#Product", "#Sample"],
   },
 ];

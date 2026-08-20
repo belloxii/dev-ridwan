@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState } from "react";
 
 import { AchievementsEditor } from "@/components/me/sections/AchievementsEditor";
+import { InboxEditor } from "@/components/me/sections/InboxEditor";
 import { JourneyEditor } from "@/components/me/sections/JourneyEditor";
 import { MediaEditor } from "@/components/me/sections/MediaEditor";
 import { PostsEditor } from "@/components/me/sections/PostsEditor";
@@ -23,8 +24,18 @@ export interface StoreInfo {
   writable: boolean;
 }
 
+/**
+ * Which pane is open.
+ *
+ * The inbox is a sibling of the content domains, not a ninth one: chat messages
+ * aren't site content, so they never enter the overrides document, the `normalize`
+ * pipeline, or the save bar. Keeping it out of `ContentDomain` is what enforces
+ * that — `patch()` can't reach it, because the type says so.
+ */
+type Pane = ContentDomain | "inbox";
+
 interface Section {
-  id: ContentDomain;
+  id: Pane;
   label: string;
   icon: string;
   /** How many entries this domain holds, for the sidebar badge. */
@@ -40,6 +51,8 @@ const SECTIONS: Section[] = [
   { id: "skills", label: "Skills", icon: "Wrench", count: (c) => c.skills.length },
   { id: "achievements", label: "Achievements", icon: "Trophy", count: (c) => c.achievements.length },
   { id: "media", label: "Media", icon: "Images", count: (c) => c.media.length },
+  // Not content — the inbox counts its own rows, which live in Supabase.
+  { id: "inbox", label: "Inbox", icon: "Inbox", count: () => undefined },
 ];
 
 type SaveState =
@@ -70,7 +83,7 @@ export function MeEditor({
   const router = useRouter();
   const [content, setContent] = useState<SiteContent>(initialContent);
   const [baseline, setBaseline] = useState(() => JSON.stringify(initialContent));
-  const [active, setActive] = useState<ContentDomain>("profile");
+  const [active, setActive] = useState<Pane>("profile");
   const [save, setSave] = useState<SaveState>({ kind: "idle" });
 
   const dirty = useMemo(() => JSON.stringify(content) !== baseline, [content, baseline]);
@@ -201,7 +214,14 @@ export function MeEditor({
         </nav>
 
         <div className="min-w-0">
-          <SaveBar dirty={dirty} save={save} writable={store.writable} onSave={commit} />
+          {/*
+            The inbox has nothing to save — replies send on Enter. So the bar only
+            appears there when the content document itself has something pending,
+            which is worth seeing from any pane.
+          */}
+          {(active !== "inbox" || dirty || save.kind === "error") && (
+            <SaveBar dirty={dirty} save={save} writable={store.writable} onSave={commit} />
+          )}
 
           <div className="mt-4 rounded-2xl border border-border bg-surface p-4 sm:p-6">
             {active === "profile" && (
@@ -255,6 +275,7 @@ export function MeEditor({
             {active === "media" && (
               <MediaEditor value={content.media} onChange={(v) => patch("media", v)} today={today} />
             )}
+            {active === "inbox" && <InboxEditor />}
           </div>
         </div>
       </div>

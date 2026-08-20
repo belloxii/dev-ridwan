@@ -106,7 +106,7 @@ export function ProfileHeader() {
           <div className="mt-4 flex flex-wrap items-center gap-2">
             {profile.socials.map((s) => (
               <a
-                key={s.label}
+                key={s.url}
                 href={s.url}
                 target={s.url.startsWith("http") ? "_blank" : undefined}
                 rel="noopener noreferrer"

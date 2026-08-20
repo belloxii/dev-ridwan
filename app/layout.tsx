@@ -8,6 +8,7 @@ import { ContentProvider } from "@/components/providers/ContentProvider";
 import { Navigation } from "@/components/nav/Navigation";
 import { MobileNavigation } from "@/components/nav/MobileNavigation";
 import { getContent } from "@/lib/content/getContent";
+import { SITE_URL } from "@/lib/siteUrl";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -21,7 +22,9 @@ const sora = Sora({
   display: "swap",
 });
 
-const SITE_URL = "https://example.com";
+/** The raster OG card, rendered from `assets/og.svg` by scripts/capture-shots.mjs. */
+const OG_IMAGE = "/assets/og.png";
+
 const DESCRIPTION =
   "The professional life of a builder and product thinker, as a living social profile — projects, journey, skills and the things being built right now.";
 
@@ -59,13 +62,13 @@ export async function generateMetadata(): Promise<Metadata> {
       description,
       siteName: `${profile.name} · Profile`,
       url: SITE_URL,
-      images: [{ url: "/assets/og.svg", width: 1200, height: 630, alt: `${profile.name} — profile` }],
+      images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: `${profile.name} — profile` }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: ["/assets/og.svg"],
+      images: [OG_IMAGE],
     },
     icons: {
       icon: [{ url: "/assets/favicon.svg", type: "image/svg+xml" }],
@@ -77,10 +80,11 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#fafafb" },
-    { media: "(prefers-color-scheme: dark)", color: "#0a0b10" },
-  ],
+  // A single colour, matching the light default. Keying this off
+  // `prefers-color-scheme` would give a dark-OS visitor dark browser chrome
+  // around a light page; `ThemeProvider` rewrites this tag when the theme is
+  // stored as dark or toggled.
+  themeColor: "#fafafb",
   width: "device-width",
   initialScale: 1,
 };

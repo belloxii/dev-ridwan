@@ -21,6 +21,8 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+# local dev-server logs, e.g. `npm start | tee start.log`
+/*.log
 
 # env files
 .env*.local

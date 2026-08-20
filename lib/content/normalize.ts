@@ -159,7 +159,9 @@ function normalizeSocial(raw: unknown): SocialLink {
     label: str(value.label),
     handle: str(value.handle),
     url: str(value.url, "#"),
-    icon: str(value.icon, "Link"),
+    // "Link2", not "Link" — the icon map has no "Link", so that fallback
+    // silently rendered a blank dot for any social saved without an icon.
+    icon: str(value.icon, "Link2"),
   };
 }
 

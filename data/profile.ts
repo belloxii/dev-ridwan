@@ -35,12 +35,21 @@ export const profile: Profile = {
     { label: "Open to", value: "Collaborations + Opportunities", detail: "Partnerships & meaningful work", icon: "Handshake" },
   ],
   socials: [
-    { label: "GitHub", handle: "@ridwan", url: "https://github.com/", icon: "Github" },
-    { label: "LinkedIn", handle: "in/ridwan", url: "https://linkedin.com/", icon: "Linkedin" },
-    { label: "X", handle: "@ridwan", url: "https://x.com/", icon: "Twitter" },
-    { label: "Email", handle: "hello@ridwan.dev", url: "mailto:hello@example.com", icon: "Mail" },
+    { label: "Website", handle: "invo.com.ng", url: "https://www.invo.com.ng/", icon: "Globe" },
+    { label: "LinkedIn", handle: "in/RidwanBA", url: "https://www.linkedin.com/in/RidwanBA", icon: "Linkedin" },
+    { label: "X", handle: "@belloxii", url: "https://www.x.com/belloxii", icon: "Twitter" },
+    // wa.me wants the number in full international form with no +, spaces or
+    // leading zero: 0810 123 7991 in Nigeria (+234) becomes 2348101237991.
+    { label: "WhatsApp", handle: "Chat on WhatsApp", url: "https://wa.me/2348101237991", icon: "WhatsApp" },
   ],
-  email: "hello@example.com",
+  /**
+   * Left empty on purpose: no email address was ever given for this site, and
+   * guessing one (`hello@invo.com.ng`) would put a possibly-dead address in front
+   * of people trying to get in touch. Nothing public renders this field, so an
+   * empty value costs nothing — fill it in at /me → Profile if you want it back
+   * in the contact list.
+   */
+  email: "",
   contact: {
     availability: "Open to collaborations, partnerships & opportunities",
     responseTime: "Usually replies within a day",

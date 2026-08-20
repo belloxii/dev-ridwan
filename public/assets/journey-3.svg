@@ -1,17 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none">
   <defs>
-    <linearGradient id="g327" x1="0" y1="0" x2="800" y2="600" gradientTransform="rotate(101 400 300)">
+    <linearGradient id="g327" x1="0" y1="0" x2="800" y2="450" gradientTransform="rotate(101 400 225)">
       <stop offset="0" stop-color="#2563EB"/>
       <stop offset="0.55" stop-color="#3B82F6"/>
       <stop offset="1" stop-color="#60A5FA"/>
     </linearGradient>
     <filter id="b327" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="27"/>
+      <feGaussianBlur stdDeviation="20"/>
     </filter>
   </defs>
-  <rect width="800" height="600" fill="url(#g327)"/>
-  <g filter="url(#b327)"><circle cx="170" cy="341" r="327" fill="#2563EB" opacity="0.43"/><circle cx="2" cy="17" r="188" fill="#3B82F6" opacity="0.29"/><circle cx="549" cy="133" r="158" fill="#60A5FA" opacity="0.43"/><circle cx="545" cy="59" r="337" fill="#2563EB" opacity="0.33"/></g>
-  <line x1="0" y1="506" x2="800" y2="76" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/><line x1="0" y1="436" x2="800" y2="124" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/><line x1="0" y1="282" x2="800" y2="21" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/>
-  <rect width="800" height="600" fill="#000000" opacity="0.06"/>
-  
+  <rect width="800" height="450" fill="url(#g327)"/>
+  <g filter="url(#b327)"><circle cx="170" cy="256" r="245" fill="#2563EB" opacity="0.43"/><circle cx="2" cy="12" r="141" fill="#3B82F6" opacity="0.29"/><circle cx="549" cy="100" r="118" fill="#60A5FA" opacity="0.43"/><circle cx="545" cy="44" r="253" fill="#2563EB" opacity="0.33"/></g>
+  <line x1="0" y1="380" x2="800" y2="57" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/><line x1="0" y1="327" x2="800" y2="93" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/><line x1="0" y1="211" x2="800" y2="15" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/>
+  <rect width="800" height="450" fill="#000000" opacity="0.06"/>
 </svg>
