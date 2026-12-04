@@ -4,7 +4,7 @@ import { useContent } from "@/components/providers/ContentProvider";
 import { Icon } from "@/components/ui/Icon";
 import { cn } from "@/lib/cn";
 
-/** The dynamic "Now" card — what I'm currently doing, right at the top. */
+/** The dynamic "Now" card  -  what I'm currently doing, right at the top. */
 export function NowCard({ className }: { className?: string }) {
   const { profile } = useContent();
 
