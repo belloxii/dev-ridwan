@@ -40,7 +40,7 @@ export function useContent(): ContentValue {
   if (!value) {
     throw new Error(
       "useContent() was called outside <ContentProvider>. Every page renders inside the root " +
-        "layout, which provides it — a component reaching this error is probably being rendered " +
+        "layout, which provides it  -  a component reaching this error is probably being rendered " +
         "in isolation.",
     );
   }
