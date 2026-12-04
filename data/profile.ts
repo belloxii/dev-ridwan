@@ -25,7 +25,7 @@ export const profile: Profile = {
   },
   now: [
     { label: "Building", value: "ClassPilot AI & WOWgAIm", detail: "Education technology and social gaming products", icon: "Hammer" },
-    { label: "Learning", value: "Python & AI Engineering", detail: "Learn@Earn Fellowship — Talent Nation", icon: "Brain" },
+    { label: "Learning", value: "Python & AI Engineering", detail: "Learn@Earn Fellowship  -  Talent Nation", icon: "Brain" },
     { label: "Exploring", value: "LLM Applications & AI Agents", detail: "Practical automation and agentic workflows", icon: "Compass" },
     { label: "Open to", value: "Internships & Collaborations", detail: "AI engineering and full-stack software opportunities", icon: "Handshake" },
   ],
