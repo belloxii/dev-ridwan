@@ -145,6 +145,35 @@ export const projects: Project[] = [
     tags: ["#InvoSchool", "#EdTech", "#Building"],
   },
   {
+    slug: "ragup",
+    name: "RAGUP",
+    tagline: "Learn and build retrieval-augmented generation systems with Python.",
+    description:
+      "An educational RAG application being started as a hands-on project for both learners and developers. The planned architecture pairs Django for the web experience with FastAPI for API services, Gemini as the initial AI provider, and Docker for a reproducible development environment.",
+    category: ["AI", "Web App", "Product"],
+    status: "building",
+    date: "2026",
+    cover: "/assets/ridwan-cover-2026.svg",
+    coverAlt: "Abstract technology artwork for RAGUP",
+    problem:
+      "Understanding retrieval-augmented generation requires more than reading about embeddings and retrieval. Learners need a practical environment where they can explore the full pipeline and developers need a clear architecture to extend.",
+    solution:
+      "RAGUP is planned as a hands-on learning and application experience covering document ingestion, chunking, embeddings, retrieval, context assembly and Gemini-powered responses. Django will provide the main web application, FastAPI will expose service endpoints, and Docker will support local development.",
+    role: "Project owner and lead developer. Initial architecture and implementation are beginning.",
+    tech: ["Python", "Django", "FastAPI", "Gemini API", "Docker", "RAG", "Vector Search"],
+    challenges: [
+      "Designing a clear boundary between the Django application and FastAPI services.",
+      "Making each stage of the RAG pipeline observable and understandable for learners.",
+      "Keeping the development environment reproducible with Docker.",
+    ],
+    results: ["Project repository created. Initial implementation is planned and underway."],
+    lessons: [],
+    gallery: [],
+    links: [{ label: "View RAGUP on GitHub", url: "https://github.com/belloxii/ragup", icon: "Github" }],
+    tags: ["#RAGUP", "#Python", "#Django", "#FastAPI", "#Gemini", "#RAG"],
+    featured: true,
+  },
+  {
     slug: "classpilot",
     name: "ClassPilot AI",
     tagline: "Plan, create and deliver better learning events.",
