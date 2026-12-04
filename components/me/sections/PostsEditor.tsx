@@ -18,7 +18,7 @@ import type { Post, PostImage, Profile, Project } from "@/lib/types";
 import { Group, Row, SectionIntro } from "./Layout";
 
 /**
- * Posts — the feed on the home tab.
+ * Posts  -  the feed on the home tab.
  *
  * Two things here are worth knowing before typing. Each post stores its own
  * author details, copied from your profile when it was created, so renaming
@@ -42,7 +42,7 @@ export function PostsEditor({
   return (
     <div>
       <SectionIntro title="Posts">
-        The feed. Newest first is the convention — the list renders in this order, it isn&apos;t sorted
+        The feed. Newest first is the convention  -  the list renders in this order, it isn&apos;t sorted
         by date.
       </SectionIntro>
 
@@ -146,7 +146,7 @@ export function PostsEditor({
 
             <Group
               title="Counts"
-              hint="Decoration only — nothing on the site counts these. Zeros are honest."
+              hint="Decoration only  -  nothing on the site counts these. Zeros are honest."
               className="mt-1 grid gap-4 sm:grid-cols-3"
             >
               <NumberField
