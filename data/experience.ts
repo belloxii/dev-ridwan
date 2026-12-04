@@ -4,8 +4,8 @@ import type { ExperienceEntry } from "@/lib/types";
 export const experience: ExperienceEntry[] = [
   {
     organization: "Kwara State Senior Secondary Schools Teaching/Non-Teaching Staff Commission (TESCOM)",
-    role: "Data Analyst & Web Developer — ICT Unit",
-    period: "May 2021 — Present",
+    role: "Data Analyst & Web Developer  -  ICT Unit",
+    period: "May 2021  -  Present",
     type: "work",
     description:
       "Support ICT operations and digital workflows, process and validate staff records, prepare recurring clearance templates, support reporting and contribute to web-development tasks.",
@@ -21,7 +21,7 @@ export const experience: ExperienceEntry[] = [
   {
     organization: "INVO Technologies",
     role: "Founder & Software Engineer",
-    period: "August 2026 — Present",
+    period: "August 2026  -  Present",
     type: "personal",
     description:
       "Founded a software venture focused on building practical digital products. Lead product direction and hands-on development across cooperative finance, education and other software products.",
@@ -34,9 +34,9 @@ export const experience: ExperienceEntry[] = [
     sample: false,
   },
   {
-    organization: "Talent Nation — Learn@Earn Fellowship",
+    organization: "Talent Nation  -  Learn@Earn Fellowship",
     role: "AI-Native Full-Stack Engineering Fellow",
-    period: "2026 — Present",
+    period: "2026  -  Present",
     type: "learning",
     description:
       "Developing practical full-stack and AI engineering capability through structured learning, coding exercises, technical assessments and project-based work.",
