@@ -28,7 +28,7 @@ export const journey: JourneyMilestone[] = [
     year: "2026",
     title: "Building AI-native products",
     description:
-      "Developing products across education technology, social gaming and agentic AI while strengthening full-stack and Python engineering skills through the Learn@Earn Fellowship.",
+      "Developing products across education technology, social gaming and agentic AI while strengthening full-stack and Python engineering skills through the Learn2Earn Fellowship.",
     projectSlug: "classpilot",
     tags: ["#AI", "#ClassPilotAI", "#WOWgAIm", "#LearnFlowAI"],
     current: true,

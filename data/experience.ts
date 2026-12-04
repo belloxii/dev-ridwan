@@ -34,7 +34,7 @@ export const experience: ExperienceEntry[] = [
     sample: false,
   },
   {
-    organization: "Talent Nation — Learn@Earn Fellowship",
+    organization: "Talent Nation — Learn2Earn Fellowship",
     role: "AI-Native Full-Stack Engineering Fellow",
     period: "2026 — Present",
     type: "learning",
