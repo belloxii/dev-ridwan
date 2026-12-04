@@ -5,7 +5,7 @@ export const achievements: Achievement[] = [
   {
     id: "talent-nation-learn-at-earn-2026",
     kind: "program",
-    title: "Learn@Earn Fellowship",
+    title: "Learn2Earn Fellowship",
     organization: "Talent Nation Program",
     date: "2026",
     description:
