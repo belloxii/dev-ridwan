@@ -17,7 +17,7 @@ import type { MediaItem } from "@/lib/types";
 import { Row, SectionIntro } from "./Layout";
 
 /**
- * Media — the masonry gallery.
+ * Media  -  the masonry gallery.
  *
  * The stored ratio is a plain number (width ÷ height) that keeps each tile's space
  * reserved before the picture loads, so it must match the file or the grid jumps.
