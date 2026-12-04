@@ -110,7 +110,7 @@ export function PostActions({
       return;
     }
 
-    const url = typeof window !== "undefined" ? `${window.location.origin}/#posts` : "";
+    const url = typeof window !== "undefined" ? `${window.location.origin}/#post-${postId}` : "";
     try {
       if (typeof navigator !== "undefined" && navigator.share) {
         await navigator.share({ title: "Ridwan's portfolio update", text: "Take a look at this update from Ridwan.", url });
