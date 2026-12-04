@@ -11,7 +11,7 @@ Built with **Next.js 15 (App Router)**, **React 19**, **TypeScript**, **Tailwind
 a network service.
 
 Content is editable from the site itself at [`/me`](#editing-content-at-me), behind a PIN,
-and the contact section is [a real conversation](#the-chat) when Supabase is configured  - 
+and the contact section is [a real conversation](#the-chat) plus persistent post engagement when Supabase is configured  - 
 an honest demo form when it isn't.
 
 ---
@@ -72,7 +72,7 @@ lib/
   chat/                   # Supabase clients (browser + service role), notifications, shared types
   types.ts                # the contract between the data layer and the UI
 scripts/                  # generate-assets (SVG art), capture-shots (real screenshots)
-supabase/schema.sql       # tables, RLS policies and triggers  -  run once in the SQL editor
+supabase/schema.sql       # chat + post engagement tables, RLS policies and triggers
 public/assets/            # generated SVG art, plus shots/  -  real screenshots of the live sites
 ```
 
@@ -277,8 +277,13 @@ which is where it's visible.
 
 1. **Create a project** at [supabase.com](https://supabase.com)  -  the free tier is plenty.
 2. **Run the schema.** SQL Editor → paste [`supabase/schema.sql`](supabase/schema.sql) →
-   run. This is not optional: it creates the two tables *and* the row-level security
-   policies that are the only thing standing between one visitor and another's messages.
+   run. This creates the chat and post-engagement tables, plus the row-level security
+   policies. The post-engagement table has no public policies: likes and shares are
+   written and counted through the server API using the server-only service-role key.
+3. **Enable post engagement.** The same Supabase URL and service-role key power likes
+   and shares. Visitors are asked for their name and email once per browser; likes are
+   counted once per email per post, while each completed share is recorded. Their
+   details are not displayed publicly.
 3. **Copy three keys** from Project Settings → API into `.env.local`:
    `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`.
 4. **Turn on Google** (optional  -  guests work without it):
