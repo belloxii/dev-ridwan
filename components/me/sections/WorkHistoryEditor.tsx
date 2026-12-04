@@ -17,7 +17,7 @@ import type { ExperienceEntry, Project } from "@/lib/types";
 import { Row, SectionIntro } from "./Layout";
 
 /**
- * Work history — the Experience list in the About tab.
+ * Work history  -  the Experience list in the About tab.
  *
  * Entries render in the order shown here, so newest first is usually what you
  * want. `sample` is the honesty switch: the timeline prints a "Sample" badge for
@@ -36,7 +36,7 @@ export function WorkHistoryEditor({
   return (
     <div>
       <SectionIntro title="Work history">
-        Roles, communities and self-directed work. Order matters — the list renders top to bottom, so
+        Roles, communities and self-directed work. Order matters  -  the list renders top to bottom, so
         put the most recent first.
       </SectionIntro>
 
@@ -46,7 +46,7 @@ export function WorkHistoryEditor({
         onChange={onChange}
         create={blankExperience}
         title={(item) => [item.role, item.organization].filter(Boolean).join(" · ")}
-        subtitle={(item) => [item.period, item.sample ? "sample" : null].filter(Boolean).join(" — ")}
+        subtitle={(item) => [item.period, item.sample ? "sample" : null].filter(Boolean).join("  -  ")}
       >
         {(item, patch) => (
           <>
@@ -70,7 +70,7 @@ export function WorkHistoryEditor({
                 value={item.period}
                 onChange={(period) => patch({ period })}
                 hint="free text"
-                placeholder="2023 — Present"
+                placeholder="2023  -  Present"
               />
               <SelectField
                 label="Type"
