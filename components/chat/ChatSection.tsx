@@ -38,7 +38,7 @@ function writeGuestToken(token: string | null) {
     if (token) window.localStorage.setItem(GUEST_KEY, token);
     else window.localStorage.removeItem(GUEST_KEY);
   } catch {
-    /* nothing to do — see above */
+    /* nothing to do  -  see above */
   }
 }
 
@@ -48,7 +48,7 @@ function writeGuestToken(token: string | null) {
  * Two identities, one send path, two receive paths:
  *
  *   Signed in (Google)  sends through our API, receives over a Supabase realtime
- *                       subscription — genuinely instant.
+ *                       subscription  -  genuinely instant.
  *   Guest               sends through our API, polls every few seconds. They have
  *                       no `auth.uid()`, so no RLS policy can match them and no
  *                       subscription is possible.
@@ -84,7 +84,7 @@ export function ChatSection() {
 
   /**
    * Credentials for our API. Prefers the Supabase session and falls back to the
-   * guest token, so one helper covers both kinds of visitor — and the token is
+   * guest token, so one helper covers both kinds of visitor  -  and the token is
    * fetched fresh each time rather than captured, which keeps a refresh from
    * leaving a stale bearer behind.
    */
@@ -154,7 +154,7 @@ export function ChatSection() {
         if (!alive) return;
 
         if (!res.ok) {
-          // A guest token that no longer resolves is stale, not a failure —
+          // A guest token that no longer resolves is stale, not a failure  - 
           // forget it and fall back to the start panel.
           if (res.status === 404) {
             writeGuestToken(null);
@@ -288,7 +288,7 @@ export function ChatSection() {
       }
       absorb([data.message as ChatMessage]);
     } catch {
-      setError("That message didn't send — check your connection.");
+      setError("That message didn't send  -  check your connection.");
     } finally {
       setSending(false);
     }
@@ -326,7 +326,7 @@ export function ChatSection() {
           <div className="min-w-0">
             <p className="truncate text-sm font-medium text-text">{thread.visitor_name}</p>
             <p className="truncate text-[11px] text-text-faint">
-              {session ? "Signed in with Google" : "Guest — email not verified"}
+              {session ? "Signed in with Google" : "Guest  -  email not verified"}
             </p>
           </div>
         </div>
