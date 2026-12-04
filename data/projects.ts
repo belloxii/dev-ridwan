@@ -26,7 +26,11 @@ export const projects: Project[] = [
     challenges: [],
     results: ["INVO Technologies was registered in Nigeria in August 2026.", "COOPR8 is deployed and operating as an INVO product."],
     lessons: [],
-    gallery: [],
+    gallery: [
+      { src: "/assets/shots/invo-1.png", alt: "INVO Technologies homepage", caption: "Company homepage" },
+      { src: "/assets/shots/invo-2.png", alt: "INVO Technologies product portfolio", caption: "Product portfolio" },
+      { src: "/assets/shots/invo-3.png", alt: "INVO Technologies services", caption: "Services" },
+    ],
     links: [{ label: "Visit INVO Technologies", url: "https://www.invo.com.ng/", icon: "Globe" }],
     tags: ["#INVO", "#Software", "#Nigeria"],
     featured: false,
