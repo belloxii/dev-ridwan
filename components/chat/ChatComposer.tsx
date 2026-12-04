@@ -12,7 +12,7 @@ const COUNTER_FROM = MAX_BODY - 200;
 
 /**
  * What a visitor is told before they type. Real people's details end up in a real
- * database, so say so — and say it here, at the moment they're about to type,
+ * database, so say so  -  and say it here, at the moment they're about to type,
  * rather than in a footer nobody reads.
  */
 const VISITOR_NOTICE =
@@ -21,7 +21,7 @@ const VISITOR_NOTICE =
 /**
  * The message box.
  *
- * Enter sends, Shift+Enter makes a newline — the convention every chat uses, and
+ * Enter sends, Shift+Enter makes a newline  -  the convention every chat uses, and
  * the hint under the box says so rather than leaving people to guess.
  *
  * Uses `inputCls` from `components/ui/Field`, but not `Field` itself: a composer
@@ -32,7 +32,7 @@ export function ChatComposer({
   sending,
   disabled,
   placeholder = "Write a message…",
-  // `notice={null}` drops it — the owner replying in /me doesn't need to be told
+  // `notice={null}` drops it  -  the owner replying in /me doesn't need to be told
   // about their own database. Omitting the prop keeps the visitor-facing default.
   notice = VISITOR_NOTICE,
 }: {
