@@ -18,7 +18,7 @@ export const skills: SkillCluster[] = [
     name: "Backend & databases",
     icon: "Database",
     description: "Application services, APIs, data modelling and persistence.",
-    skills: ["Spring Boot", "Spring Security", "REST APIs", "PostgreSQL", "MySQL", "Prisma", "Flyway"],
+    skills: ["Spring Boot", "Spring Security", "Node.js", "REST APIs", "PostgreSQL", "MySQL", "Prisma", "Flyway"],
   },
   {
     name: "AI & automation",
