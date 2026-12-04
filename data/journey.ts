@@ -1,43 +1,36 @@
 import type { JourneyMilestone } from "@/lib/types";
 
-/** The story of how I got here — a milestone timeline. */
+/** Selected milestones from education, professional work and product building. */
 export const journey: JourneyMilestone[] = [
   {
-    year: "2024",
-    title: "The first spark",
+    year: "2015–2019",
+    title: "Computer Science at the University of Ilorin",
     description:
-      "Started exploring technology and building digital products. Everything was new — and everything was interesting.",
-    image: "/assets/journey-1.svg",
-    imageAlt: "Abstract artwork representing the start of the journey",
-    tags: ["#Beginning", "#Curiosity"],
+      "Studied Computer Science and completed a Bachelor of Science degree, building a foundation in computing, software and problem-solving.",
+    tags: ["#ComputerScience", "#UniversityOfIlorin", "#Education"],
   },
   {
-    year: "2025",
-    title: "First builds & communities",
+    year: "2021",
+    title: "Joined TESCOM's ICT Unit",
     description:
-      "Built early projects, joined hackathons, and participated in technology communities. Learned that shipping something small beats planning something large.",
-    image: "/assets/journey-2.svg",
-    imageAlt: "Abstract artwork representing early builds and community",
-    tags: ["#FirstBuilds", "#Hackathons", "#Community"],
+      "Started working in ICT and data operations, supporting staff-data processing, reporting, digital workflows and web-development tasks.",
+    tags: ["#ICT", "#DataAnalysis", "#PublicService"],
   },
   {
     year: "2026",
-    title: "Building bigger things",
+    title: "Founded INVO Technologies",
     description:
-      "Started building larger products including SkillHub and Wale — platforms with real users in mind, not just demos.",
-    projectSlug: "skillhub",
-    image: "/assets/journey-3.svg",
-    imageAlt: "Abstract artwork representing larger products",
-    tags: ["#SkillHub", "#Wale", "#Products"],
+      "Established a software venture to build practical digital products, including COOPR8 and Invo School.",
+    projectSlug: "invo",
+    tags: ["#Entrepreneurship", "#INVO", "#SaaS"],
   },
   {
-    year: "NOW",
-    title: "Deepening & connecting",
+    year: "2026",
+    title: "Building AI-native products",
     description:
-      "Building products, learning AI, exploring Web3, and looking for meaningful collaborations with people building useful things.",
-    image: "/assets/journey-4.svg",
-    imageAlt: "Abstract artwork representing the present",
-    tags: ["#AI", "#Web3", "#Collaboration"],
+      "Developing products across education technology, social gaming and agentic AI while strengthening full-stack and Python engineering skills through the Learn@Earn Fellowship.",
+    projectSlug: "classpilot",
+    tags: ["#AI", "#ClassPilotAI", "#WOWgAIm", "#LearnFlowAI"],
     current: true,
   },
 ];
