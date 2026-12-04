@@ -372,69 +372,27 @@ a broken provider can never lose a message — the write commits first.
 
 ---
 
-## Replace these with your real information
+## Portfolio content and accuracy
 
-Everything below is a deliberate placeholder. **No employment, company, award, metric,
-user count or testimonial here is real** — sample entries are labelled *Sample* in the
-UI, and the Experience and Achievements tabs carry a visible disclaimer.
+The committed content under `data/` is the public portfolio's source of truth.
 
-Either edit the files below, or set a PIN and do all of it at [`/me`](#editing-content-at-me).
+- `data/profile.ts` contains Ridwan Bello's profile, professional summary, social links and current focus.
+- `data/projects.ts` lists launched products, active builds and early concepts. The status on each project is intentional: roadmap items are not presented as completed features.
+- `data/experience.ts` contains the TESCOM ICT/data role, INVO Technologies founder experience and the Talent Nation Learn@Earn Fellowship.
+- `data/skills.ts` groups languages, frontend, backend, AI and deployment skills.
+- `data/achievements.ts` contains confirmed programme participation only; placeholder awards and certificates have been removed.
+- `data/posts.ts` contains project updates. Engagement counters start at zero rather than displaying invented likes, comments or shares.
+- `data/media.ts` points to screenshots already committed under `public/assets/shots/`.
 
-**1. `data/profile.ts` — start here**
+### Profile images
 
-| Field | Currently |
-| --- | --- |
-| `name`, `handle` | `Ridwan`, `@ridwan` |
-| `headline`, `bio`, `longBio` | Placeholder copy — rewrite in your voice |
-| `location`, `locationFlag`, `status` | `Nigeria`, `🇳🇬`, `Currently building` |
-| `avatar`, `cover` | Generated SVGs — swap for real images |
-| `resumeUrl` | Unset — every Resume button stays hidden until you add a PDF |
-| `stats` | `12 / 5 / 8 / 6 / 3+` — **invented. Set these to your real numbers** |
-| `now` | What you're building / learning / exploring / open to |
-| `socials` | **Real** — website, LinkedIn, X and WhatsApp all point at live profiles |
-| `email` | **Empty on purpose** — no address was ever given, and guessing one would put a possibly-dead inbox in front of people. Nothing public renders it; fill it in if you want it back in the contact list |
+- The profile picture uses the public GitHub avatar at `avatars.githubusercontent.com`.
+- The cover banner is the local vector asset `public/assets/ridwan-cover.svg`.
+- To replace the avatar with a different headshot, upload the image to the site's `/me` editor or update `data/profile.ts` to a hosted image URL. The host must be allowed in `next.config.ts` when using `next/image`.
 
-**2. Other data files**
+### Keeping project claims accurate
 
-- `data/projects.ts` — Invo, Coopr8, Invo Data and SkillHub carry **real** live URLs and
-  copy taken from what those sites actually say. Fields those sites can't tell me — your
-  role, outcomes, lessons — are left **empty** rather than filled with plausible-sounding
-  sentences. Wale has no live URL yet, so its links are still `#`. SkillHub's listed
-  `Spring Boot` / `PostgreSQL` stack is inferred, not confirmed from the public site.
-- `data/experience.ts` — all three entries are `sample: true`. Replace with real roles.
-- `data/achievements.ts` — placeholder hackathons/programs/certifications. **Do not ship
-  these as real credentials.**
-- `data/posts.ts` — engagement counts (`likes`, `comments`, `shares`) are invented numbers.
-- `data/journey.ts`, `data/skills.ts`, `data/media.ts` — review and make them yours.
-  `data/media.ts` still points at generated abstract art.
-
-**3. Site-level**
-
-- `SITE_URL` — optional, and detected automatically on Vercel. Set it if you have a custom
-  domain, so Open Graph images and notification links resolve. See
-  [Environment variables](#environment-variables-one-by-one).
-- `public/assets/shots/` — **real screenshots** of the four live sites, captured by
-  `npm run shots` (see [Regenerating imagery](#regenerating-imagery)). Re-run it when
-  those sites change.
-- `public/assets/` — the remaining SVGs are generated abstract art. Replace with real
-  screenshots and photos (keep the same paths, or update the `data/` references).
-- `public/favicon.ico` — generated from the same mark as `assets/favicon.svg`. Browsers use
-  the SVG; this covers the `/favicon.ico` path Chrome requests regardless.
-
-### Regenerating imagery
-
-```bash
-npm run assets   # the generated SVG art — deterministic, no network
-npm run shots    # real screenshots of the live sites, plus assets/og.png
-```
-
-`npm run shots` drives headless Chrome over the DevTools protocol — the same technique as
-the browser test harness, so it adds no dependency — and needs network access and a Chrome
-install. It writes PNGs to `public/assets/shots/`, which are **committed** like the
-generated SVGs, so a clone never has to run it. Next.js indexes `public/` at server
-startup, so restart `npm run dev` after adding files there.
-
----
+Before adding a project, confirm its public URL, repository visibility, implemented features and current status. Mark unfinished work as **Building** or **Idea**. Do not publish private repository links, invented user counts, fabricated engagement, placeholder certificates or unverified outcomes.
 
 ## Notes
 
