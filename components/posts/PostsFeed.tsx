@@ -5,7 +5,7 @@ import { PostCard } from "./PostCard";
 import { Avatar } from "@/components/ui/Avatar";
 import { Icon } from "@/components/ui/Icon";
 
-/** The default tab — a social feed of posts. */
+/** The default tab  -  a social feed of posts. */
 export function PostsFeed({ onOpenProject }: { onOpenProject?: (slug: string) => void }) {
   const { posts, profile } = useContent();
 
