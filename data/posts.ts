@@ -2,8 +2,8 @@ import type { Post } from "@/lib/types";
 import { profile } from "./profile";
 
 /**
- * Portfolio updates about current products. Engagement counters remain zero
- * until genuine interactions are collected; no fabricated social proof.
+ * Portfolio updates about current products and learning milestones.
+ * Engagement counters remain zero until genuine interactions are collected.
  */
 export const posts: Post[] = [
   {
@@ -32,7 +32,7 @@ export const posts: Post[] = [
     date: "2026-12-04",
     projectSlug: "classpilot",
     text:
-      "Currently developing ClassPilot AI  -  a platform for planning and delivering masterclasses. The work brings together AI-assisted learning content, event pages, registration, payments and participant communication.",
+      "Currently developing ClassPilot AI, a platform for planning and delivering masterclasses. The work brings together AI-assisted learning content, event pages, registration, payments and participant communication.",
     tags: ["#ClassPilotAI", "#EdTech", "#AI"],
     likes: 0,
     comments: 0,
@@ -40,7 +40,7 @@ export const posts: Post[] = [
     visual: "project",
   },
   {
-    id: "post-wowgaim-progress",
+    id: "post-wowgaim-linkedin",
     type: "building",
     author: profile.name,
     authorHandle: profile.handle,
@@ -48,12 +48,29 @@ export const posts: Post[] = [
     date: "2026-12-04",
     projectSlug: "wowgaim",
     text:
-      "Building WOWgAIm as a social gaming platform for creating and hosting interactive games. Current product priorities include timed questions, game-code joining, live leaderboards and a big-screen host experience.",
-    tags: ["#WOWgAIm", "#TypeScript", "#RealTime"],
+      "I'm building WOWgAIm, a social trivia and challenge platform where creators can publish timed games and players can join with a game code. The project is being developed as a JavaScript and TypeScript monorepo, with timed questions, live game updates, leaderboards and a big-screen host experience. The goal is to make creating and playing interactive challenges feel social, simple and fun.",
+    tags: ["#WOWgAIm", "#JavaScript", "#TypeScript", "#SocialGaming", "#BuildingInPublic"],
     likes: 0,
     comments: 0,
     shares: 0,
     visual: "project",
+    featured: true,
+  },
+  {
+    id: "post-learn2earn-digital-translator",
+    type: "learning",
+    author: profile.name,
+    authorHandle: profile.handle,
+    authorAvatar: profile.avatar,
+    date: "2026-12-04",
+    text:
+      "A progress update from my Talent Nation Learn@Earn Fellowship: I've completed the five-tier Digital Translator Python mission. The work covered writing clear instructions, designing an ATM algorithm, building a calculator around input-processing-output, understanding data types and digital representation, and planning the architecture of an online store. It was a useful exercise in breaking problems down, expressing logic clearly and connecting programming concepts to practical systems. I'm continuing to build my Python and problem-solving foundations through hands-on work.",
+    tags: ["#TalentNation", "#Learn2Earn", "#Python", "#DigitalTranslator", "#ProblemSolving"],
+    likes: 0,
+    comments: 0,
+    shares: 0,
+    visual: "text",
+    featured: true,
   },
   {
     id: "post-learnflow-ai",
