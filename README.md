@@ -381,7 +381,7 @@ The committed content under `data/` is the public portfolio's source of truth.
 - `data/experience.ts` contains the TESCOM ICT/data role, INVO Technologies founder experience and the Talent Nation Learn2Earn Fellowship.
 - `data/skills.ts` groups languages, frontend, backend, AI and deployment skills.
 - `data/achievements.ts` contains confirmed programme participation only; placeholder awards and certificates have been removed.
-- `data/posts.ts` contains project updates. Engagement counters start at zero rather than displaying invented likes, comments or shares.
+- `data/posts.ts` contains project updates and documented learning milestones. Engagement counters start at zero rather than displaying invented likes, comments or shares.
 - `data/media.ts` points to screenshots already committed under `public/assets/shots/`.
 
 ### Profile images
