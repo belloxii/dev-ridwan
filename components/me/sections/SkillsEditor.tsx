@@ -7,7 +7,7 @@ import type { SkillCluster } from "@/lib/types";
 
 import { Row, SectionIntro } from "./Layout";
 
-/** Skill clusters — the grouped grid on the About tab. */
+/** Skill clusters  -  the grouped grid on the About tab. */
 export function SkillsEditor({
   value,
   onChange,
