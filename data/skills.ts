@@ -1,32 +1,41 @@
 import type { SkillCluster } from "@/lib/types";
 
-/**
- * Skills as clusters of tags — NOT fake percentages. Each cluster is a
- * theme with the concrete skills inside it.
- */
+/** Skill groups reflect tools and practices used in projects or current training. */
 export const skills: SkillCluster[] = [
   {
-    name: "Technology",
+    name: "Programming languages",
     icon: "Code2",
-    description: "The tools I build with day to day.",
-    skills: ["React", "JavaScript", "Java", "Spring Boot", "APIs", "Git", "Databases"],
+    description: "Languages used across work, products and ongoing learning.",
+    skills: ["Java", "JavaScript", "TypeScript", "Python", "SQL", "PHP"],
   },
   {
-    name: "AI",
+    name: "Frontend engineering",
+    icon: "PanelsTopLeft",
+    description: "Building responsive web applications and user experiences.",
+    skills: ["React", "Next.js", "Vite", "Tailwind CSS", "HTML", "CSS"],
+  },
+  {
+    name: "Backend & databases",
+    icon: "Database",
+    description: "Application services, APIs, data modelling and persistence.",
+    skills: ["Spring Boot", "Spring Security", "REST APIs", "PostgreSQL", "MySQL", "Prisma", "Flyway"],
+  },
+  {
+    name: "AI & automation",
     icon: "Sparkles",
-    description: "Building with and around modern AI.",
-    skills: ["AI-assisted development", "AI agents", "Prompt engineering", "AI product development"],
+    description: "Practical model integrations and AI-enabled product workflows.",
+    skills: ["Gemini API integration", "LLM API integration", "Prompt engineering", "AI agent workflows", "OCR and data extraction", "AI-assisted development"],
   },
   {
-    name: "Product",
+    name: "Cloud & engineering tools",
+    icon: "Cloud",
+    description: "Source control, deployment and development environments.",
+    skills: ["Git", "GitHub", "Linux", "AWS EC2", "Vercel", "Nginx", "Docker Compose", "CI/CD"],
+  },
+  {
+    name: "Product engineering",
     icon: "Layers",
-    description: "Turning problems into products people use.",
-    skills: ["Product strategy", "MVP development", "UX thinking", "User research", "Product validation"],
-  },
-  {
-    name: "Business",
-    icon: "TrendingUp",
-    description: "The context products live in.",
-    skills: ["Entrepreneurship", "Business modeling", "Market research", "Startup strategy"],
+    description: "Turning requirements into maintainable software products.",
+    skills: ["Multi-tenant SaaS", "Database design", "API integration", "Authentication", "Debugging", "Testing", "Technical documentation"],
   },
 ];
