@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="533" viewBox="0 0 1600 533" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="533" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B27"/>
+      <stop offset=".55" stop-color="#10145A"/>
+      <stop offset="1" stop-color="#28105B"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1600" y2="533" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F46E5" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#6D5DFB" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#C026D3" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="line" x1="950" y1="100" x2="1550" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset=".55" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#E879F9"/>
+    </linearGradient>
+    <filter id="glow" x="700" y="-100" width="1050" height="800" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <radialGradient id="orb" cx="0" cy="0" r="1" gradientTransform="matrix(0 280 -580 0 1370 255)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4338CA" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#4338CA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="533" fill="url(#bg)"/>
+  <rect width="1600" height="533" fill="url(#orb)"/>
+  <path d="M0 335C210 265 315 390 520 360C730 330 850 430 1060 397C1265 365 1390 240 1600 300V533H0V335Z" fill="url(#wave)" opacity=".62"/>
+  <path d="M0 430C220 350 355 465 570 430C770 398 920 490 1120 445C1310 402 1435 310 1600 350" stroke="#4F46E5" stroke-opacity=".4" stroke-width="2"/>
+  <g opacity=".9" stroke="url(#line)" stroke-width="2">
+    <path d="M880 310L1035 310L1105 240L1230 240L1310 160L1460 160L1530 90"/>
+    <path d="M980 430L1080 430L1155 355L1280 355L1365 270L1495 270L1570 195"/>
+    <path d="M1050 120L1145 120L1200 65L1320 65L1380 20"/>
+    <path d="M1180 500L1260 500L1320 440L1430 440L1500 370L1600 370"/>
+    <path d="M1080 170L1080 95L1150 25"/>
+    <path d="M1410 330L1410 250L1470 190"/>
+  </g>
+  <g filter="url(#glow)" stroke="url(#line)" stroke-width="8" opacity=".35">
+    <path d="M880 310L1035 310L1105 240L1230 240L1310 160L1460 160L1530 90"/>
+    <path d="M980 430L1080 430L1155 355L1280 355L1365 270L1495 270L1570 195"/>
+  </g>
+  <g fill="#22D3EE">
+    <circle cx="880" cy="310" r="5"/><circle cx="1105" cy="240" r="5"/><circle cx="1310" cy="160" r="5"/><circle cx="1530" cy="90" r="5"/>
+    <circle cx="980" cy="430" r="5"/><circle cx="1155" cy="355" r="5"/><circle cx="1365" cy="270" r="5"/>
+  </g>
+  <g fill="#C084FC">
+    <circle cx="1035" cy="310" r="4"/><circle cx="1230" cy="240" r="4"/><circle cx="1460" cy="160" r="4"/>
+    <circle cx="1080" cy="430" r="4"/><circle cx="1280" cy="355" r="4"/><circle cx="1495" cy="270" r="4"/>
+  </g>
+  <g stroke="#818CF8" stroke-opacity=".32" fill="#312E81" fill-opacity=".24">
+    <path d="M1280 78L1370 30L1458 78L1368 128L1280 78Z"/>
+    <path d="M1390 330L1480 280L1565 330L1475 380L1390 330Z"/>
+    <path d="M1160 205L1240 160L1320 205L1240 250L1160 205Z"/>
+  </g>
+  <circle cx="1515" cy="55" r="7" fill="#E879F9"/>
+  <circle cx="1515" cy="55" r="20" stroke="#E879F9" stroke-opacity=".25"/>
+  <circle cx="1190" cy="470" r="5" fill="#22D3EE"/>
+  <circle cx="1190" cy="470" r="18" stroke="#22D3EE" stroke-opacity=".22"/>
+</svg>
