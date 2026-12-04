@@ -15,7 +15,7 @@ interface Comment {
 }
 
 /**
- * Post interactions — like, bookmark, share, and comments.
+ * Post interactions  -  like, bookmark, share, and comments.
  * All state is local + persisted to localStorage (clearly a demo, no
  * backend). Handlers are isolated so a real API can drop in later.
  */
@@ -63,7 +63,7 @@ export function PostActions({
       setCopied(true);
       window.setTimeout(() => setCopied(false), 1600);
     } catch {
-      /* user dismissed share sheet — ignore */
+      /* user dismissed share sheet  -  ignore */
     }
   };
 
@@ -128,7 +128,7 @@ export function PostActions({
             <div className="space-y-3 px-4 py-3">
               {localComments.length === 0 && (
                 <p className="text-xs text-text-faint">
-                  No comments yet — be the first. (Demo: comments are saved in your browser only.)
+                  No comments yet  -  be the first. (Demo: comments are saved in your browser only.)
                 </p>
               )}
               {localComments.map((c) => (
