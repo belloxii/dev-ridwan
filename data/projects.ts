@@ -237,6 +237,7 @@ export const projects: Project[] = [
     gallery: [],
     links: [],
     tags: ["#VYRO", "#CreativeAI", "#Concept"],
+    featured: true,
   },,
   {
     slug: "trustreport",
