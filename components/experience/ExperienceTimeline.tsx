@@ -22,7 +22,7 @@ export function ExperienceTimeline({ onOpenProject }: { onOpenProject?: (slug: s
       <div className="flex items-start gap-2 rounded-xl border border-border bg-surface-2 px-4 py-3 text-xs text-text-muted">
         <Icon name="Circle" size={13} className="mt-0.5 shrink-0 text-accent" />
         <p>
-          Entries marked <span className="font-medium text-text">sample</span> are placeholders — replace them
+          Entries marked <span className="font-medium text-text">sample</span> are placeholders  -  replace them
           with your real roles. No companies or titles here are claimed as real employment.
         </p>
       </div>
