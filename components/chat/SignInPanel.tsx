@@ -82,7 +82,7 @@ export function SignInPanel({
         </span>
         <h3 className="mt-3 text-base font-semibold text-text">Start a conversation</h3>
         <p className="mx-auto mt-1 max-w-xs text-sm text-text-muted">
-          Messages arrive in real time. Leave one and I&apos;ll reply here — you&apos;ll also get
+          Messages arrive in real time. Leave one and I&apos;ll reply here  -  you&apos;ll also get
           the thread back when you return.
         </p>
       </div>
