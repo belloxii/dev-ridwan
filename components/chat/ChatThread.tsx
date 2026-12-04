@@ -69,7 +69,7 @@ export function ChatThread({
             <p className="mt-3 text-sm font-medium text-text">No messages yet.</p>
             <p className="mt-1 max-w-xs text-xs text-text-muted">
               Say hello, ask about a project, or describe what you&apos;re building. Replies land
-              here — you can close the tab and come back to them.
+              here  -  you can close the tab and come back to them.
             </p>
           </div>
         ))}
