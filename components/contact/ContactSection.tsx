@@ -23,7 +23,7 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
  * What sits on the right depends on whether there's a backend behind it. With
  * Supabase configured it's a real chat; without it, it's the validated demo form
  * this site shipped with, which says in plain words that nothing was sent. The
- * one thing it must never do is imply a message reached someone when it didn't —
+ * one thing it must never do is imply a message reached someone when it didn't  - 
  * so the fallback isn't a degraded chat, it's the honest form.
  */
 export function ContactSection() {
@@ -79,8 +79,8 @@ export function ContactSection() {
  * The no-backend fallback.
  *
  * Validates properly and then says exactly what happened: nothing was sent.
- * Three places carry that message — the comment on the submit path, the success
- * panel, and the caption under the button — and all three are load-bearing. If
+ * Three places carry that message  -  the comment on the submit path, the success
+ * panel, and the caption under the button  -  and all three are load-bearing. If
  * this ever becomes a real form, they change together.
  */
 function DemoForm() {
@@ -103,7 +103,7 @@ function DemoForm() {
     const e = validate();
     setErrors(e);
     if (Object.keys(e).length === 0) {
-      // DEMO ONLY — no backend. Nothing is actually sent.
+      // DEMO ONLY  -  no backend. Nothing is actually sent.
       setSent(true);
     }
   };
@@ -129,7 +129,7 @@ function DemoForm() {
             <Icon name="CheckCircle2" size={26} />
           </span>
           <h3 className="mt-3 text-base font-semibold text-text">
-            Form validated — thanks, {form.name.split(" ")[0]}!
+            Form validated  -  thanks, {form.name.split(" ")[0]}!
           </h3>
           <p className="mt-1 max-w-sm text-sm text-text-muted">
             This is a front-end demo, so no message was actually sent. Wire this form to an
@@ -203,7 +203,7 @@ function DemoForm() {
             <Icon name="Send" size={16} /> Send message
           </button>
           <p className="text-center text-xs text-text-faint">
-            Demo form — validates in the browser, no message is sent.
+            Demo form  -  validates in the browser, no message is sent.
           </p>
         </motion.form>
       )}
