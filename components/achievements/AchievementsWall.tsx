@@ -25,7 +25,7 @@ export function AchievementsWall() {
         <Icon name="Circle" size={13} className="mt-0.5 shrink-0 text-accent" />
         <p>
           Items marked <span className="font-medium text-text">sample</span> are placeholders. No real awards,
-          programs, or certifications are claimed — swap these for genuine achievements.
+          programs, or certifications are claimed  -  swap these for genuine achievements.
         </p>
       </div>
 
