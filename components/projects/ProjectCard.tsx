@@ -30,7 +30,7 @@ export function ProjectCard({
     <motion.button
       type="button"
       onClick={() => onOpen(project.slug)}
-      aria-label={`Open ${project.name} — project details`}
+      aria-label={`Open ${project.name}  -  project details`}
       initial={{ opacity: 0, y: 16 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-40px" }}
