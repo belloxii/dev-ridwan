@@ -3,17 +3,23 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
+import { useState } from "react";
 import { useContent } from "@/components/providers/ContentProvider";
 import { Icon } from "@/components/ui/Icon";
 import { ResumeButton } from "./ResumeButton";
-import { useLocalStorage } from "@/lib/useLocalStorage";
+import { Modal } from "@/components/ui/Modal";
 import { cn } from "@/lib/cn";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
 export function ProfileHeader() {
   const { profile } = useContent();
-  const [following, setFollowing, hydrated] = useLocalStorage("profile-following", false);
+  const [connectOpen, setConnectOpen] = useState(false);
+  const [contactOpen, setContactOpen] = useState(false);
+  const linkedin = profile.socials.find((social) => social.label.toLowerCase() === "linkedin");
+  const xProfile = profile.socials.find((social) => social.label.toLowerCase() === "x");
+  const whatsappMessage = encodeURIComponent("Hi Ridwan, I found your portfolio website and would like to connect with you.");
+  const whatsappUrl = `https://wa.me/2348101237991?text=${whatsappMessage}`;
 
   return (
     <div className="overflow-hidden rounded-3xl border border-border bg-surface card-shadow">
@@ -58,14 +64,9 @@ export function ProfileHeader() {
 
           {/* Desktop action buttons */}
           <div className="mb-1 hidden items-center gap-2 sm:flex">
-            <FollowButton following={following} hydrated={hydrated} onToggle={() => setFollowing((v) => !v)} />
+            <button type="button" onClick={() => setConnectOpen(true)} className="inline-flex items-center gap-1.5 rounded-full accent-gradient px-4 py-2 text-sm font-semibold text-accent-contrast transition-opacity hover:opacity-90"><Icon name="Handshake" size={15} /> Connect</button>
             <ResumeButton />
-            <Link
-              href="/#contact"
-              className="inline-flex items-center gap-1.5 rounded-full border border-border bg-surface px-4 py-2 text-sm font-medium text-text transition-colors hover:bg-surface-2"
-            >
-              <Icon name="Send" size={15} /> Contact
-            </Link>
+            <button type="button" onClick={() => setContactOpen(true)} className="inline-flex items-center gap-1.5 rounded-full border border-border bg-surface px-4 py-2 text-sm font-medium text-text transition-colors hover:bg-surface-2"><Icon name="Send" size={15} /> Contact</button>
           </div>
         </div>
 
@@ -120,23 +121,39 @@ export function ProfileHeader() {
 
           {/* Mobile action buttons */}
           <div className="mt-4 grid grid-cols-2 gap-2 sm:hidden">
-            <FollowButton following={following} hydrated={hydrated} onToggle={() => setFollowing((v) => !v)} full />
-            <Link
-              href="/#contact"
-              className="inline-flex items-center justify-center gap-1.5 rounded-full border border-border bg-surface px-4 py-2.5 text-sm font-medium text-text transition-colors hover:bg-surface-2"
-            >
-              <Icon name="Send" size={15} /> Contact
-            </Link>
+            <button type="button" onClick={() => setConnectOpen(true)} className="inline-flex w-full items-center justify-center gap-1.5 rounded-full accent-gradient px-4 py-2.5 text-sm font-semibold text-accent-contrast transition-opacity hover:opacity-90"><Icon name="Handshake" size={15} /> Connect</button>
+            <button type="button" onClick={() => setContactOpen(true)} className="inline-flex items-center justify-center gap-1.5 rounded-full border border-border bg-surface px-4 py-2.5 text-sm font-medium text-text transition-colors hover:bg-surface-2"><Icon name="Send" size={15} /> Contact</button>
             {/* Spans the row so the two-column rhythm above is preserved */}
             <ResumeButton full className="col-span-2" />
           </div>
         </motion.div>
       </div>
+      <Modal open={connectOpen} onClose={() => setConnectOpen(false)} label="Connect with Ridwan">
+        <div className="p-6 sm:p-8">
+          <div className="flex items-start justify-between gap-4">
+            <div><p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">Let's connect</p><h2 className="mt-2 text-2xl font-bold text-text">Find me on social media</h2><p className="mt-2 text-sm text-text-muted">Choose a platform to view my profile and connect.</p></div>
+            <button type="button" onClick={() => setConnectOpen(false)} aria-label="Close" className="rounded-full p-2 text-text-muted hover:bg-surface-2"><Icon name="X" size={18} /></button>
+          </div>
+          <div className="mt-6 grid gap-3 sm:grid-cols-2">
+            {linkedin && <a href={linkedin.url} target="_blank" rel="noopener noreferrer" onClick={() => setConnectOpen(false)} className="flex items-center gap-3 rounded-2xl border border-border bg-surface-2 p-4 transition-colors hover:border-accent/40"><span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#0A66C2]/10 text-[#0A66C2]"><Icon name="Linkedin" size={22} /></span><span><span className="block font-semibold text-text">LinkedIn</span><span className="text-sm text-text-muted">{linkedin.handle}</span></span><Icon name="ArrowUpRight" size={17} className="ml-auto text-text-faint" /></a>}
+            {xProfile && <a href={xProfile.url} target="_blank" rel="noopener noreferrer" onClick={() => setConnectOpen(false)} className="flex items-center gap-3 rounded-2xl border border-border bg-surface-2 p-4 transition-colors hover:border-accent/40"><span className="flex h-11 w-11 items-center justify-center rounded-xl bg-surface text-text"><Icon name="Twitter" size={21} /></span><span><span className="block font-semibold text-text">X</span><span className="text-sm text-text-muted">{xProfile.handle}</span></span><Icon name="ArrowUpRight" size={17} className="ml-auto text-text-faint" /></a>}
+          </div>
+        </div>
+      </Modal>
+      <Modal open={contactOpen} onClose={() => setContactOpen(false)} label="Message me on WhatsApp">
+        <div className="p-6 sm:p-8">
+          <div className="flex items-start justify-between gap-4">
+            <div><p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">Contact</p><h2 className="mt-2 text-2xl font-bold text-text">Message me on whatsapp</h2><p className="mt-2 text-sm leading-relaxed text-text-muted">Start a WhatsApp conversation. A short message will be prepared for you, and you can edit it before sending.</p></div>
+            <button type="button" onClick={() => setContactOpen(false)} aria-label="Close" className="rounded-full p-2 text-text-muted hover:bg-surface-2"><Icon name="X" size={18} /></button>
+          </div>
+          <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" onClick={() => setContactOpen(false)} className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-5 py-3 font-semibold text-[#062b16] transition-opacity hover:opacity-90"><Icon name="MessageCircle" size={19} /> Continue to WhatsApp <Icon name="ArrowUpRight" size={16} /></a>
+          <p className="mt-3 text-center text-xs text-text-faint">WhatsApp: +234 810 123 7991</p>
+        </div>
+      </Modal>
     </div>
   );
 }
 
-function FollowButton({
   following,
   hydrated,
   onToggle,
