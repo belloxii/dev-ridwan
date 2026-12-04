@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { motion } from "framer-motion";
 import { useState } from "react";
 import { useContent } from "@/components/providers/ContentProvider";
@@ -154,32 +153,3 @@ export function ProfileHeader() {
   );
 }
 
-  following,
-  hydrated,
-  onToggle,
-  full = false,
-}: {
-  following: boolean;
-  hydrated: boolean;
-  onToggle: () => void;
-  full?: boolean;
-}) {
-  return (
-    <button
-      type="button"
-      onClick={onToggle}
-      aria-pressed={following}
-      className={cn(
-        "inline-flex items-center justify-center gap-1.5 rounded-full px-4 py-2.5 text-sm font-semibold transition-all active:scale-95 sm:py-2",
-        full && "w-full",
-        following
-          ? "border border-border bg-surface-2 text-text"
-          : "accent-gradient text-accent-contrast hover:opacity-90",
-      )}
-    >
-      <Icon name={following ? "Check" : "Handshake"} size={15} />
-      {/* Avoid hydration flash: only show state-dependent label after hydration */}
-      {hydrated ? (following ? "Connected" : "Connect") : "Connect"}
-    </button>
-  );
-}
