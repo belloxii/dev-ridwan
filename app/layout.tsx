@@ -26,23 +26,23 @@ const sora = Sora({
 const OG_IMAGE = "/assets/og.png";
 
 const DESCRIPTION =
-  "The professional life of a builder and product thinker, as a living social profile — projects, journey, skills and the things being built right now.";
+  "The professional life of a builder and product thinker, as a living social profile  -  projects, journey, skills and the things being built right now.";
 
 /**
  * Async because the title, description and author all come from editable
- * content — a name change in `/me` has to reach the document head too, not just
+ * content  -  a name change in `/me` has to reach the document head too, not just
  * the visible page.
  */
 export async function generateMetadata(): Promise<Metadata> {
   const { profile } = await getContent();
-  const title = `${profile.name} — Builder, Product Thinker & Technologist`;
+  const title = `${profile.name}  -  Builder, Product Thinker & Technologist`;
   const description = profile.bio || DESCRIPTION;
 
   return {
     metadataBase: new URL(SITE_URL),
     title: {
       default: title,
-      template: `%s — ${profile.name}`,
+      template: `%s  -  ${profile.name}`,
     },
     description,
     applicationName: `${profile.name} · Profile`,
@@ -62,7 +62,7 @@ export async function generateMetadata(): Promise<Metadata> {
       description,
       siteName: `${profile.name} · Profile`,
       url: SITE_URL,
-      images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: `${profile.name} — profile` }],
+      images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: `${profile.name}  -  profile` }],
     },
     twitter: {
       card: "summary_large_image",
