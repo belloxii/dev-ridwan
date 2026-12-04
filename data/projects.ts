@@ -238,7 +238,7 @@ export const projects: Project[] = [
     links: [],
     tags: ["#VYRO", "#CreativeAI", "#Concept"],
     featured: true,
-  },,
+  },
   {
     slug: "trustreport",
     name: "TrustReport",
