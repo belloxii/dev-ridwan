@@ -1,6 +1,6 @@
 import type { JourneyMilestone } from "@/lib/types";
 
-/** Selected milestones from education, professional work and product building. */
+/** Selected milestones from education, product building and technical learning. */
 export const journey: JourneyMilestone[] = [
   {
     year: "2015–2019",
@@ -8,13 +8,6 @@ export const journey: JourneyMilestone[] = [
     description:
       "Studied Computer Science and completed a Bachelor of Science degree, building a foundation in computing, software and problem-solving.",
     tags: ["#ComputerScience", "#UniversityOfIlorin", "#Education"],
-  },
-  {
-    year: "2021",
-    title: "Joined TESCOM's ICT Unit",
-    description:
-      "Started working in ICT and data operations, supporting staff-data processing, reporting, digital workflows and web-development tasks.",
-    tags: ["#ICT", "#DataAnalysis", "#PublicService"],
   },
   {
     year: "2026",
@@ -26,9 +19,23 @@ export const journey: JourneyMilestone[] = [
   },
   {
     year: "2026",
+    title: "Joined the Talent Nation Learn@Earn Fellowship",
+    description:
+      "Started a structured learning journey in Python, full-stack engineering and applied AI, with practical coding missions and project-based work.",
+    tags: ["#TalentNation", "#Learn2Earn", "#Python", "#AIEngineering"],
+  },
+  {
+    year: "2026",
+    title: "Completed the Digital Translator mission",
+    description:
+      "Worked through all five tiers of the Python mission, from instruction writing and algorithm design to input-processing-output, data representation and online-store architecture.",
+    tags: ["#Python", "#ProblemSolving", "#DigitalTranslator"],
+  },
+  {
+    year: "2026",
     title: "Building AI-native products",
     description:
-      "Developing products across education technology, social gaming and agentic AI while strengthening full-stack and Python engineering skills through the Learn@Earn Fellowship.",
+      "Developing products across education technology, social gaming and agentic AI while strengthening full-stack and Python engineering skills.",
     projectSlug: "classpilot",
     tags: ["#AI", "#ClassPilotAI", "#WOWgAIm", "#LearnFlowAI"],
     current: true,
