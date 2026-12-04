@@ -17,7 +17,7 @@ export const profile: Profile = {
   avatarAlt: "Ridwan Bello's GitHub profile picture",
   cover: "/assets/ridwan-cover.svg",
   stats: {
-    projects: 9,
+    projects: 10,
     products: 6,
     collaborations: 0,
     hackathons: 0,
