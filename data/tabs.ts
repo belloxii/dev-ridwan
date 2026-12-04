@@ -1,6 +1,6 @@
 import type { TabDef } from "@/lib/types";
 
-/** Profile tabs — order here defines the tab strip. */
+/** Profile tabs  -  order here defines the tab strip. */
 export const tabs: TabDef[] = [
   { id: "posts", label: "Posts", icon: "Newspaper" },
   { id: "about", label: "About", icon: "UserRound" },
