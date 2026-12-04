@@ -30,7 +30,7 @@ export interface StoreInfo {
  * The inbox is a sibling of the content domains, not a ninth one: chat messages
  * aren't site content, so they never enter the overrides document, the `normalize`
  * pipeline, or the save bar. Keeping it out of `ContentDomain` is what enforces
- * that — `patch()` can't reach it, because the type says so.
+ * that  -  `patch()` can't reach it, because the type says so.
  */
 type Pane = ContentDomain | "inbox";
 
@@ -51,7 +51,7 @@ const SECTIONS: Section[] = [
   { id: "skills", label: "Skills", icon: "Wrench", count: (c) => c.skills.length },
   { id: "achievements", label: "Achievements", icon: "Trophy", count: (c) => c.achievements.length },
   { id: "media", label: "Media", icon: "Images", count: (c) => c.media.length },
-  // Not content — the inbox counts its own rows, which live in Supabase.
+  // Not content  -  the inbox counts its own rows, which live in Supabase.
   { id: "inbox", label: "Inbox", icon: "Inbox", count: () => undefined },
 ];
 
@@ -64,7 +64,7 @@ type SaveState =
 /**
  * The editor.
  *
- * Holds the whole content document in state and PUTs all of it on save — the
+ * Holds the whole content document in state and PUTs all of it on save  -  the
  * document is a few kilobytes, so per-field patching would add moving parts for
  * no real gain. What comes back from the server replaces local state, because the
  * server normalizes what it stores (slugs get generated, unnamed projects get
@@ -215,7 +215,7 @@ export function MeEditor({
 
         <div className="min-w-0">
           {/*
-            The inbox has nothing to save — replies send on Enter. So the bar only
+            The inbox has nothing to save  -  replies send on Enter. So the bar only
             appears there when the content document itself has something pending,
             which is worth seeing from any pane.
           */}
@@ -344,7 +344,7 @@ function StoreBanner({ store }: { store: StoreInfo }) {
         </p>
         <p className="mt-1 text-sm text-text-muted">
           {store.label}. You can browse and draft changes, but nothing will persist until a store is
-          configured — set <code className="text-text">KV_REST_API_URL</code> and{" "}
+          configured  -  set <code className="text-text">KV_REST_API_URL</code> and{" "}
           <code className="text-text">KV_REST_API_TOKEN</code> (Vercel KV or Upstash; the free tier is
           enough). The README has the steps.
         </p>
@@ -358,7 +358,7 @@ function StoreBanner({ store }: { store: StoreInfo }) {
       Saving to: {store.label}
       {store.kind === "local" && (
         <span className="text-text-muted">
-          — this file lives in the repo, so commit it to publish these edits.
+           -  this file lives in the repo, so commit it to publish these edits.
         </span>
       )}
     </p>
