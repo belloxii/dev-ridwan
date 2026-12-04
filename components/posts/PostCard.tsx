@@ -104,7 +104,14 @@ export function PostCard({
             className="group flex w-full flex-col overflow-hidden rounded-xl border border-border bg-surface-2 text-left transition-all hover:border-accent/40 hover:card-shadow sm:flex-row"
           >
             <div className="relative aspect-video w-full shrink-0 sm:aspect-auto sm:w-36">
-              <Image src={project.cover} alt={project.coverAlt} fill loading="lazy" className="object-cover" sizes="(max-width: 640px) 100vw, 144px" />
+              <Image
+                src={project.gallery[0]?.src ?? project.cover}
+                alt={project.gallery[0]?.alt ?? project.coverAlt}
+                fill
+                loading="lazy"
+                className="object-cover"
+                sizes="(max-width: 640px) 100vw, 144px"
+              />
             </div>
             <div className="flex min-w-0 flex-1 flex-col justify-center gap-1 p-3">
               <div className="flex items-center gap-2">
