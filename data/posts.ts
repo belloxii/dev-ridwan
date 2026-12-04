@@ -32,7 +32,7 @@ export const posts: Post[] = [
     date: "2026-12-04",
     projectSlug: "classpilot",
     text:
-      "Currently developing ClassPilot AI — a platform for planning and delivering masterclasses. The work brings together AI-assisted learning content, event pages, registration, payments and participant communication.",
+      "Currently developing ClassPilot AI  -  a platform for planning and delivering masterclasses. The work brings together AI-assisted learning content, event pages, registration, payments and participant communication.",
     tags: ["#ClassPilotAI", "#EdTech", "#AI"],
     likes: 0,
     comments: 0,
