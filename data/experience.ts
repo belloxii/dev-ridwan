@@ -1,52 +1,50 @@
 import type { ExperienceEntry } from "@/lib/types";
 
-/**
- * SAMPLE experience data — clearly labelled so nothing is mistaken for
- * real employment. Replace with real roles as they come. No invented
- * companies or titles: each entry is explicitly sample/placeholder.
- */
+/** Verified work, founder and fellowship experience. */
 export const experience: ExperienceEntry[] = [
   {
-    organization: "Personal Building Practice",
-    role: "Independent Product Builder (sample)",
-    period: "2025 — Present",
+    organization: "Kwara State Senior Secondary Schools Teaching/Non-Teaching Staff Commission (TESCOM)",
+    role: "Data Analyst & Web Developer — ICT Unit",
+    period: "May 2021 — Present",
+    type: "work",
+    description:
+      "Support ICT operations and digital workflows, process and validate staff records, prepare recurring clearance templates, support reporting and contribute to web-development tasks.",
+    achievements: [
+      "Supported promotion-letter processing for more than 7,000 staff.",
+      "Prepared confirmation documentation for 1,942 Level 8 officers.",
+      "Supported staff-data collection, verification and reporting across field and headquarters workflows.",
+      "Provided ICT support and helped improve recurring administrative processes.",
+    ],
+    skills: ["Data analysis", "Data validation", "Web development", "ICT support", "Reporting", "Process improvement", "JavaScript", "SQL"],
+    sample: false,
+  },
+  {
+    organization: "INVO Technologies",
+    role: "Founder & Software Engineer",
+    period: "August 2026 — Present",
     type: "personal",
     description:
-      "Building products end-to-end as an independent builder — from problem framing and product design through implementation and iteration.",
+      "Founded a software venture focused on building practical digital products. Lead product direction and hands-on development across cooperative finance, education and other software products.",
     achievements: [
-      "Shipped SkillHub and Wale as working products in progress.",
-      "Developed a repeatable build loop: problem → prototype → test → refine.",
+      "Built and deployed COOPR8, a cooperative finance management SaaS platform.",
+      "Developing Invo School and other digital products under the INVO umbrella.",
     ],
-    skills: ["Product strategy", "React / Next.js", "Full-stack prototyping", "AI-assisted development"],
-    projectSlug: "skillhub",
-    sample: true,
+    skills: ["Product development", "Java", "Spring Boot", "React", "TypeScript", "PostgreSQL", "AI integration", "Cloud deployment"],
+    projectSlug: "invo",
+    sample: false,
   },
   {
-    organization: "Community & Hackathons",
-    role: "Participant & Collaborator (sample)",
-    period: "2024 — Present",
-    type: "community",
-    description:
-      "Active in tech communities and hackathon environments — building prototypes under time pressure and learning through collaboration.",
-    achievements: [
-      "Participated in multiple hackathon weekends (sample count: 6).",
-      "Built prototypes in small teams under 24–48 hour constraints.",
-    ],
-    skills: ["Rapid prototyping", "Team collaboration", "Pitching", "Time-boxed delivery"],
-    sample: true,
-  },
-  {
-    organization: "Self-Directed Learning",
-    role: "Learning Journey",
-    period: "2024 — Present",
+    organization: "Talent Nation — Learn@Earn Fellowship",
+    role: "AI-Native Full-Stack Engineering Fellow",
+    period: "2026 — Present",
     type: "learning",
     description:
-      "Structured self-learning across product development, AI and emerging tech — documented in public as a way to build and teach simultaneously.",
+      "Developing practical full-stack and AI engineering capability through structured learning, coding exercises, technical assessments and project-based work.",
     achievements: [
-      "Working knowledge of React, Java / Spring Boot, and API design.",
-      "Deepening expertise in AI agents, prompt engineering, and AI product development.",
+      "Building stronger Python programming and problem-solving foundations.",
+      "Developing practical understanding of LLM integrations, AI applications and full-stack engineering.",
     ],
-    skills: ["React", "JavaScript", "Java", "Spring Boot", "APIs", "Git"],
+    skills: ["Python", "JavaScript", "TypeScript", "AI engineering", "LLM APIs", "Problem solving", "Git"],
     sample: false,
   },
 ];

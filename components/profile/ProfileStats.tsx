@@ -4,16 +4,14 @@ import { useContent } from "@/components/providers/ContentProvider";
 
 export function ProfileStats() {
   const { profile } = useContent();
-  const { projects, products, collaborations, hackathons, yearsBuilding } = profile.stats;
+  const { projects, products, yearsBuilding } = profile.stats;
 
   return (
-    <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
+    <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
       {[
-        { value: `${projects}`, label: "Projects" },
-        { value: `${products}`, label: "Products Built" },
-        { value: `${collaborations}`, label: "Collaborations" },
-        { value: `${hackathons}`, label: "Hackathons" },
-        { value: `${yearsBuilding} yrs`, label: "Building" },
+        { value: `${projects}`, label: "Featured projects" },
+        { value: `${products}`, label: "Products & platforms" },
+        { value: `${yearsBuilding} yrs`, label: "Technology experience" },
       ].map((s) => (
         <div
           key={s.label}
