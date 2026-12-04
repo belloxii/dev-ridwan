@@ -1,23 +1,7 @@
 import type { ExperienceEntry } from "@/lib/types";
 
-/** Verified work, founder and fellowship experience. */
+/** Current founder and fellowship experience. */
 export const experience: ExperienceEntry[] = [
-  {
-    organization: "Kwara State Senior Secondary Schools Teaching/Non-Teaching Staff Commission (TESCOM)",
-    role: "Data Analyst & Web Developer  -  ICT Unit",
-    period: "May 2021  -  Present",
-    type: "work",
-    description:
-      "Support ICT operations and digital workflows, process and validate staff records, prepare recurring clearance templates, support reporting and contribute to web-development tasks.",
-    achievements: [
-      "Supported promotion-letter processing for more than 7,000 staff.",
-      "Prepared confirmation documentation for 1,942 Level 8 officers.",
-      "Supported staff-data collection, verification and reporting across field and headquarters workflows.",
-      "Provided ICT support and helped improve recurring administrative processes.",
-    ],
-    skills: ["Data analysis", "Data validation", "Web development", "ICT support", "Reporting", "Process improvement", "JavaScript", "SQL"],
-    sample: false,
-  },
   {
     organization: "INVO Technologies",
     role: "Founder & Software Engineer",
@@ -41,8 +25,8 @@ export const experience: ExperienceEntry[] = [
     description:
       "Developing practical full-stack and AI engineering capability through structured learning, coding exercises, technical assessments and project-based work.",
     achievements: [
-      "Building stronger Python programming and problem-solving foundations.",
-      "Developing practical understanding of LLM integrations, AI applications and full-stack engineering.",
+      "Completed the five-tier Digital Translator Python mission, covering instruction writing, an ATM algorithm, calculator input-processing-output, data types and digital representation, and online-store architecture.",
+      "Strengthening Python programming, problem-solving, LLM integrations and applied AI through hands-on work.",
     ],
     skills: ["Python", "JavaScript", "TypeScript", "AI engineering", "LLM APIs", "Problem solving", "Git"],
     sample: false,
