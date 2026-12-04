@@ -19,9 +19,9 @@ import { Group, Row, SectionIntro } from "./Layout";
 /**
  * Identity, bio, résumé, pictures, stats, "Now", socials and contact details.
  *
- * This is the domain that feeds the most places on the site — the header, the
+ * This is the domain that feeds the most places on the site  -  the header, the
  * sidebar, the About tab, the contact panel and the page metadata all read from
- * it — so each group notes where its fields actually surface.
+ * it  -  so each group notes where its fields actually surface.
  */
 export function ProfileEditor({
   value,
@@ -105,7 +105,7 @@ export function ProfileEditor({
           onChange={(longBio) => patch({ longBio })}
           rows={8}
           hint="About tab"
-          placeholder="The fuller version — how you got here and what you care about."
+          placeholder="The fuller version  -  how you got here and what you care about."
         />
       </Group>
 
@@ -136,7 +136,7 @@ export function ProfileEditor({
 
       <Group
         title="Resume"
-        hint="Leave the file empty and every Resume button disappears — nothing broken, just hidden."
+        hint="Leave the file empty and every Resume button disappears  -  nothing broken, just hidden."
       >
         <FileField
           label="Resume file or URL"
@@ -199,7 +199,7 @@ export function ProfileEditor({
           value={value.featuredProjectSlug}
           projects={projects}
           onChange={(featuredProjectSlug) => patch({ featuredProjectSlug })}
-          emptyLabel="— no featured card —"
+          emptyLabel=" -  no featured card  - "
         />
       </Group>
 
