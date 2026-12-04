@@ -17,7 +17,7 @@ export interface TagsFieldProps {
 }
 
 /**
- * Chip editor for `string[]` — tags, tech lists, skills, achievements bullets.
+ * Chip editor for `string[]`  -  tags, tech lists, skills, achievements bullets.
  *
  * Enter or comma commits the draft; Backspace in an empty box removes the last
  * chip. The draft is also committed on blur, so a value typed and left behind
