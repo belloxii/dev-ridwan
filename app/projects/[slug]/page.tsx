@@ -8,7 +8,7 @@ import { ProjectDetail } from "@/components/projects/ProjectDetail";
 import { Icon } from "@/components/ui/Icon";
 
 /**
- * Prerender the projects that exist at build time — the common case, and the
+ * Prerender the projects that exist at build time  -  the common case, and the
  * fast one. `dynamicParams` is left at its default (`true`) so a project added
  * later through `/me` renders on demand instead of 404ing until the next
  * deploy; saving invalidates `CONTENT_TAG`, which regenerates these pages.
@@ -33,13 +33,13 @@ export async function generateMetadata({
     description: project.tagline,
     openGraph: {
       type: "article",
-      title: `${project.name} — ${profile.name}`,
+      title: `${project.name}  -  ${profile.name}`,
       description: project.tagline,
       images: [{ url: project.cover, alt: project.coverAlt }],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${project.name} — ${profile.name}`,
+      title: `${project.name}  -  ${profile.name}`,
       description: project.tagline,
       images: [project.cover],
     },
