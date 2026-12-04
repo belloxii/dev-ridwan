@@ -16,7 +16,7 @@ export interface IconFieldProps {
 /**
  * A lucide icon name, with the rendered icon next to it.
  *
- * Only the names bundled in `components/ui/Icon.tsx` work — anything else falls
+ * Only the names bundled in `components/ui/Icon.tsx` work  -  anything else falls
  * back to a dot on the live site, so an unknown name is called out here where it
  * can still be fixed. The `<datalist>` makes the valid set discoverable without
  * a 1,000-entry dropdown.
@@ -31,7 +31,7 @@ export function IconField({ label, value, onChange, hint, className }: IconField
       label={label}
       htmlFor={id}
       hint={hint ?? "lucide name"}
-      error={value && !known ? `"${value}" isn't a bundled icon — it will render as a dot.` : undefined}
+      error={value && !known ? `"${value}" isn't a bundled icon  -  it will render as a dot.` : undefined}
       className={className}
     >
       <div className="flex gap-2">
