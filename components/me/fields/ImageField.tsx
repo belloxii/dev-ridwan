@@ -23,7 +23,7 @@ export interface ImageFieldProps {
  *
  * The preview is a plain `<img>` on purpose. `next/image` only accepts hosts
  * listed in `next.config.ts`, and this field has to be able to preview any URL
- * the owner pastes — including one that the public site will then fail to
+ * the owner pastes  -  including one that the public site will then fail to
  * optimize, which is exactly when seeing it here is useful.
  */
 export function ImageField({
