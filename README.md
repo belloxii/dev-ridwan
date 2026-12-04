@@ -106,6 +106,10 @@ identically.
 
 ---
 
+## Project documentation
+
+See [docs/PROJECTS.md](docs/PROJECTS.md) for the portfolio-wide project index, repository links, documentation status and project-status conventions.
+
 ## Behaviour worth knowing
 
 - **Tabs** write to `?tab=…`, so every section is shareable and browser back/forward
