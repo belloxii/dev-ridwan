@@ -237,5 +237,37 @@ export const projects: Project[] = [
     gallery: [],
     links: [],
     tags: ["#VYRO", "#CreativeAI", "#Concept"],
+  },,
+  {
+    slug: "trustreport",
+    name: "TrustReport",
+    tagline: "Community incident reporting built around evidence and verification.",
+    description:
+      "A functional proof of concept for privacy-aware community incident reporting, designed to make evidence, corroboration and review status visible.",
+    category: ["Product", "AI", "Web App"],
+    status: "building",
+    date: "2026",
+    cover: "/assets/ridwan-cover.svg",
+    coverAlt: "Abstract technology artwork for TrustReport",
+    problem:
+      "Community incident information can spread without enough evidence, structured location details or a transparent way to distinguish unverified reports from corroborated incidents.",
+    solution:
+      "TrustReport explores structured incident reporting, evidence capture, community corroboration, reviewer audit trails, privacy-aware reporting and a GIS map with safer-route guidance. Its AI pre-assessment uses Gemini when configured and a clearly identified heuristic fallback otherwise.",
+    role: "Product builder and full-stack implementer.",
+    tech: ["React 19", "TypeScript", "TanStack Start", "Tailwind CSS", "Google Gemini API", "GIS"],
+    challenges: [
+      "Making report credibility and verification status transparent instead of treating every submission as confirmed.",
+      "Protecting reporter privacy while keeping incident information useful.",
+      "Separating AI-assisted pre-assessment from human review and official verification.",
+    ],
+    results: [
+      "Functional hackathon proof of concept with structured reporting, corroboration, reviewer audit trails and GIS features.",
+      "Public source repository with implementation and technical limitations documented.",
+    ],
+    lessons: [],
+    gallery: [],
+    links: [{ label: "View TrustReport on GitHub", url: "https://github.com/belloxii/trustreport", icon: "Github" }],
+    tags: ["#TrustReport", "#CivicTech", "#AI", "#InformationYouCanTrust"],
+    featured: true,
   },
 ];
