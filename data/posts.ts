@@ -24,6 +24,23 @@ export const posts: Post[] = [
     featured: true,
   },
   {
+    id: "post-ragup-kickoff",
+    type: "building",
+    author: profile.name,
+    authorHandle: profile.handle,
+    authorAvatar: profile.avatar,
+    date: "2026-12-04",
+    projectSlug: "ragup",
+    text:
+      "Starting RAGUP, a hands-on project to learn how retrieval-augmented generation systems work by building one. The planned stack brings together Python, Django for the main web application, FastAPI for API services, Gemini as the initial AI provider and Docker for the development environment. RAGUP is intended for both learners and developers, with the goal of making each part of the RAG pipeline practical to explore, from document ingestion and chunking to retrieval and grounded responses. I will be building it in phases and documenting what I learn along the way.",
+    tags: ["#RAGUP", "#Python", "#Django", "#FastAPI", "#Gemini", "#Docker", "#RAG", "#BuildingInPublic"],
+    likes: 0,
+    comments: 0,
+    shares: 0,
+    visual: "project",
+    featured: true,
+  },
+  {
     id: "post-classpilot-progress",
     type: "building",
     author: profile.name,
