@@ -72,7 +72,7 @@ export function ProfileShell({ initialTab }: { initialTab: string }) {
           <ProfileHeader />
           <ProfileStats />
 
-          {/* Now card — prominent, near the top (mobile + tablet) */}
+          {/* Now card  -  prominent, near the top (mobile + tablet) */}
           <NowCard className="lg:hidden" />
 
           <ProfileTabs active={active} onChange={onChangeTab} />
@@ -103,13 +103,13 @@ export function ProfileShell({ initialTab }: { initialTab: string }) {
             </AnimatePresence>
           </div>
 
-          {/* Contact — always at the bottom of the main column */}
+          {/* Contact  -  always at the bottom of the main column */}
           <div className="pt-6">
             <ContactSection />
           </div>
         </div>
 
-        {/* Right sidebar — desktop only */}
+        {/* Right sidebar  -  desktop only */}
         <aside className="hidden lg:block">
           <div className="sticky top-20 space-y-4">
             <NowCard />
@@ -132,11 +132,11 @@ export function ProfileShell({ initialTab }: { initialTab: string }) {
         </aside>
       </div>
 
-      {/* Shared project detail modal — opened from posts, projects, journey, experience */}
+      {/* Shared project detail modal  -  opened from posts, projects, journey, experience */}
       <Modal
         open={!!openProject}
         onClose={onCloseProject}
-        label={openProject ? `${openProject.name} — project details` : "Project details"}
+        label={openProject ? `${openProject.name}  -  project details` : "Project details"}
       >
         {openProject && <ProjectDetail project={openProject} onClose={onCloseProject} variant="modal" />}
       </Modal>
