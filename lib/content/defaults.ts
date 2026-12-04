@@ -11,7 +11,7 @@ import type { SiteContent } from "@/lib/types";
 /**
  * The committed baseline for every content domain.
  *
- * `/me` never rewrites these files — it stores a partial override document and
+ * `/me` never rewrites these files  -  it stores a partial override document and
  * the two are merged per request (see `lib/content/getContent.ts`). So this is
  * what a fresh clone renders, what an empty store renders, and what the site
  * falls back to if the store is unreachable.
