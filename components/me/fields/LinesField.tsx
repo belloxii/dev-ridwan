@@ -17,8 +17,8 @@ export interface LinesFieldProps {
 }
 
 /**
- * A `string[]` of full sentences — bullet lists like challenges, results,
- * lessons and role achievements — edited as one line per item.
+ * A `string[]` of full sentences  -  bullet lists like challenges, results,
+ * lessons and role achievements  -  edited as one line per item.
  *
  * A chip editor is wrong for these: they are prose, not labels. While the
  * textarea is focused the raw text is kept locally, so pressing Enter for a new
