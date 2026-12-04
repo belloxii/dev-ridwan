@@ -130,7 +130,7 @@ export function ProfileHeader() {
       <Modal open={connectOpen} onClose={() => setConnectOpen(false)} label="Connect with Ridwan">
         <div className="p-6 sm:p-8">
           <div className="flex items-start justify-between gap-4">
-            <div><p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">Let's connect</p><h2 className="mt-2 text-2xl font-bold text-text">Find me on social media</h2><p className="mt-2 text-sm text-text-muted">Choose a platform to view my profile and connect.</p></div>
+            <div><p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">Let&apos;s connect</p><h2 className="mt-2 text-2xl font-bold text-text">Find me on social media</h2><p className="mt-2 text-sm text-text-muted">Choose a platform to view my profile and connect.</p></div>
             <button type="button" onClick={() => setConnectOpen(false)} aria-label="Close" className="rounded-full p-2 text-text-muted hover:bg-surface-2"><Icon name="X" size={18} /></button>
           </div>
           <div className="mt-6 grid gap-3 sm:grid-cols-2">
