@@ -15,7 +15,7 @@ export interface MultiSelectFieldProps<T extends string> {
 }
 
 /**
- * Several choices from a closed set — project categories, for instance.
+ * Several choices from a closed set  -  project categories, for instance.
  *
  * Rendered as toggle buttons rather than a multiple `<select>`, which is close
  * to unusable on touch devices.
