@@ -1,239 +1,241 @@
 import type { Project } from "@/lib/types";
 
 /**
- * Real projects.
- *
- * Copy here is drawn from what each live site actually states — its own headline,
- * meta description, and the summaries on invo.com.ng. Where a site doesn't
- * evidence something (measurable results, lessons), the array is left empty
- * rather than filled with something plausible; `ListBlock` in ProjectDetail
- * omits empty sections.
- *
- * The `role` line on each entry says how the project relates to you, not a job
- * title — set those to your actual roles.
- *
- * Gallery `alt` and `caption` describe what each committed screenshot actually
- * shows, so re-running `scripts/capture-shots.mjs` after a site redesign means
- * re-checking these too — a caption that no longer matches its image is worse
- * than no caption.
+ * Portfolio projects. Status labels distinguish shipped products from work in
+ * progress and early concepts. Descriptions avoid presenting roadmap items as
+ * completed features.
  */
 export const projects: Project[] = [
   {
     slug: "invo",
     name: "INVO Technologies",
-    tagline: "Personalizing the Web, One User at a Time.",
+    tagline: "Building practical digital products for businesses and institutions.",
     description:
-      "A software company building intelligent, scalable, user-centric digital solutions for businesses and institutions across Nigeria and beyond — and the umbrella the products below ship under.",
+      "A Nigerian software venture founded to design, build and operate user-centred digital products, including cooperative finance and education technology solutions.",
     category: ["Product", "Web App"],
     status: "launched",
     date: "2026",
     cover: "/assets/shots/invo-cover.png",
     coverAlt: "The INVO Technologies homepage",
     problem:
-      "Software sold to Nigerian businesses and institutions is often rigid, generic, and built for a level of digital literacy its actual users don't have — so it gets bought, then worked around.",
+      "Businesses and institutions need software that reflects their real workflows, supports different user roles and is practical for the people who use it.",
     solution:
-      "INVO builds to a stated principle: digital experiences should adapt to people, not the other way around. In practice that means AI-driven personalization, modular dashboards that differ by user type, and inclusive UX aimed at users across varying digital literacy levels.",
-    role: "My company — the umbrella for the products below.",
-    tech: [
-      "React",
-      "Node.js",
-      "Spring Boot",
-      "PostgreSQL",
-      "REST APIs",
-      "GraphQL",
-      "Tailwind CSS",
-      "D3.js",
-    ],
+      "INVO develops focused digital products for specific operational needs, with an emphasis on useful workflows, accessible interfaces and maintainable software.",
+    role: "Founder and product lead.",
+    tech: ["Java", "Spring Boot", "JavaScript", "React", "PostgreSQL", "REST APIs"],
     challenges: [],
-    results: [
-      "COOPR8 delivered and live.",
-      "Five further products listed on the site — two in progress, three marked coming soon.",
-    ],
+    results: ["INVO Technologies was registered in Nigeria in August 2026.", "COOPR8 is deployed and operating as an INVO product."],
     lessons: [],
-    gallery: [
-      {
-        src: "/assets/shots/invo-1.png",
-        alt: "The Our Partners row on invo.com.ng, showing Paystack, COOPR8, Ilorin Innovation Hub and the Kwara State Government",
-        caption: "Partners",
-      },
-      {
-        src: "/assets/shots/invo-2.png",
-        alt: "Service cards for data-driven dashboards, cloud-ready APIs and mobile optimisation, above the start of the projects grid",
-        caption: "Services, then the projects",
-      },
-      {
-        src: "/assets/shots/invo-3.png",
-        alt: "Project cards marked Coming Soon — an e-commerce platform, a hospital management system and an analytics dashboard — above the contact form",
-        caption: "What's next",
-      },
-    ],
-    links: [{ label: "Visit invo.com.ng", url: "https://www.invo.com.ng/", icon: "Globe" }],
+    gallery: [],
+    links: [{ label: "Visit INVO Technologies", url: "https://www.invo.com.ng/", icon: "Globe" }],
     tags: ["#INVO", "#Software", "#Nigeria"],
-    featured: true,
+    featured: false,
   },
   {
     slug: "coopr8",
     name: "COOPR8",
-    tagline: "The Smarter Way to Run Your Cooperative Society.",
+    tagline: "Cooperative finance management, organised in one platform.",
     description:
-      "A cooperative society management platform handling member registration, savings, loans and shares, with Paystack payments and role-based access.",
+      "A multi-tenant cooperative management SaaS platform for member records, savings, loans, shares, payments and day-to-day cooperative operations.",
     category: ["Product", "Web App"],
     status: "launched",
     date: "2026",
     cover: "/assets/shots/coopr8-cover.png",
     coverAlt: "The COOPR8 homepage",
     problem:
-      "Cooperative societies run on savings, loans and shares that are still tracked in ledgers and spreadsheets — slow to reconcile, hard to audit, and impossible for members to see into.",
+      "Many cooperative societies manage member information and financial activity through paper ledgers and disconnected spreadsheets, making reconciliation, reporting and access control difficult.",
     solution:
-      "COOPR8 puts the whole cycle in one system: member registration, savings, loans and shares, with Paystack handling payments and role-based access separating what an executive, a clerk and a member can each do.",
-    role: "Delivered under INVO Technologies.",
-    tech: ["React", "Paystack", "PWA", "Vercel"],
-    challenges: [],
-    results: ["Listed as delivered on invo.com.ng — the platform is live."],
+      "COOPR8 brings cooperative workflows into a shared platform with organisation-level tenant separation, role-based access, savings and loan workflows, share management and Paystack payment integration. A Gemini-powered document-scanning workflow supports OCR and the organisation of extracted data fields.",
+    role: "Founder and lead engineer through INVO Technologies.",
+    tech: ["Java 17", "Spring Boot", "React", "PostgreSQL", "Flyway", "Paystack", "Cloudinary", "Gemini API", "AWS EC2", "Nginx"],
+    challenges: ["Designing tenant isolation for multiple cooperative organisations in a shared application.", "Maintaining secure role-based access across member, staff and administrator workflows.", "Integrating payments and document processing into existing cooperative operations."],
+    results: ["Deployed frontend and backend application.", "Backend hosted on AWS EC2 behind Nginx.", "Integrated Paystack payments and Gemini-powered document OCR/data organisation."],
     lessons: [],
     gallery: [
-      {
-        src: "/assets/shots/coopr8-1.png",
-        alt: "COOPR8's key features — member management, loan application and approval, repayment tracking, savings, shares and an admin dashboard",
-        caption: "The six core modules",
-      },
-      {
-        src: "/assets/shots/coopr8-2.png",
-        alt: "Cards for notifications and alerts and for responsive design, above the How to Get Started section",
-        caption: "Notifications & alerts",
-      },
-      {
-        src: "/assets/shots/coopr8-3.png",
-        alt: "The three getting-started steps — visit the platform, try the demo, request onboarding — above the closing call to action",
-        caption: "Getting started",
-      },
+      { src: "/assets/shots/coopr8-1.png", alt: "COOPR8 member management, loan application, repayment, savings, shares and administration features", caption: "Core cooperative workflows" },
+      { src: "/assets/shots/coopr8-2.png", alt: "COOPR8 notifications and responsive design section", caption: "Notifications and responsive design" },
+      { src: "/assets/shots/coopr8-3.png", alt: "COOPR8 getting-started information", caption: "Getting started" },
     ],
-    links: [{ label: "View Live Project", url: "https://coopr8.invo.com.ng/", icon: "ExternalLink" }],
-    tags: ["#COOPR8", "#FinTech", "#Delivered"],
+    links: [{ label: "Open COOPR8", url: "https://coopr8.invoit.top/", icon: "ExternalLink" }],
+    tags: ["#COOPR8", "#FinTech", "#SaaS", "#MultiTenant"],
     featured: true,
   },
   {
     slug: "invo-data",
     name: "Invo Data",
-    tagline: "Instant mobile data & bill payment in Nigeria.",
+    tagline: "Mobile data, airtime and bill payments in one place.",
     description:
-      "A VTU platform for buying data bundles and airtime and paying electricity and cable TV bills instantly — MTN, Airtel, Glo and 9mobile, plus DStv and GOtv.",
+      "A Nigerian VTU platform for purchasing mobile data and airtime and paying supported electricity and cable television bills.",
     category: ["Product", "Web App"],
     status: "launched",
     date: "2026",
     cover: "/assets/shots/invo-data-cover.png",
-    coverAlt: "The Invo Data homepage — “Instant Data & Bills Payment Made Simple”",
+    coverAlt: "The Invo Data homepage",
     problem:
-      "Topping up data or settling an electricity or cable bill in Nigeria means juggling separate apps, USSD strings and bank portals, at rates that vary by where you buy.",
+      "Customers often have to switch between different services to purchase airtime, data and pay household bills.",
     solution:
-      "One place for all of it: data bundles and airtime across the four networks, electricity and cable TV bills, delivered instantly and priced to compete — plus a reseller tier with wholesale pricing and an API, for people who want to run their own data business on top of it.",
-    role: "An INVO Technologies product.",
-    tech: ["React", "Vite", "Cloudflare"],
+      "Invo Data brings supported top-ups and bill-payment services into one digital experience, with a reseller-oriented direction for users who want to operate their own data business.",
+    role: "Product builder through INVO Technologies.",
+    tech: ["React", "Vite", "JavaScript", "Cloudflare"],
     challenges: [],
     results: [],
     lessons: [],
     gallery: [
-      {
-        src: "/assets/shots/invo-data-1.png",
-        alt: "The Invo Data services row — buy data, buy airtime, electricity bills and cable TV",
-        caption: "The four services",
-      },
-      {
-        src: "/assets/shots/invo-data-2.png",
-        alt: "Why Choose Us cards: secure and reliable, instant delivery, best rates and 24/7 support",
-        caption: "The pitch",
-      },
-      {
-        src: "/assets/shots/invo-data-3.png",
-        alt: "The Become a Reseller panel, listing wholesale pricing, API integration, a dedicated account manager and marketing support",
-        caption: "Reseller programme",
-      },
+      { src: "/assets/shots/invo-data-1.png", alt: "Invo Data service options", caption: "Supported services" },
+      { src: "/assets/shots/invo-data-2.png", alt: "Invo Data product benefits", caption: "Service benefits" },
+      { src: "/assets/shots/invo-data-3.png", alt: "Invo Data reseller programme", caption: "Reseller programme" },
     ],
-    links: [{ label: "View Live Project", url: "https://data.invo.com.ng/", icon: "ExternalLink" }],
+    links: [{ label: "Visit Invo Data", url: "https://data.invo.com.ng/", icon: "ExternalLink" }],
     tags: ["#InvoData", "#VTU", "#Nigeria"],
-    featured: true,
   },
   {
     slug: "skillhub",
     name: "SkillHub",
-    tagline: "Learn, Teach, Barter & Monetize Expertise.",
+    tagline: "Learn, teach, barter and monetise expertise.",
     description:
-      "An all-in-one ecosystem connecting ambitious learners, verified mentors, peer skill swappers and physical Knowledge Hubs — learn online or locally, collaborate on real projects, and manage secure payouts with escrow protection.",
+      "A skills and knowledge-exchange ecosystem connecting learners, mentors and peers through mentorship, skill swaps and community learning spaces.",
     category: ["Product", "AI", "Web3"],
     status: "building",
     date: "2026",
     cover: "/assets/shots/skillhub-cover.png",
-    coverAlt: "The SkillHub homepage, beside a sample verified-mentor card",
+    coverAlt: "The SkillHub homepage",
     problem:
-      "Access to practical skills and mentorship is uneven. People who want to learn often can't find the right guidance, and people with knowledge lack a simple way to share it and be recognised for it.",
+      "People seeking practical skills often struggle to find relevant guidance, while people with useful knowledge need accessible ways to teach, exchange skills and earn from their expertise.",
     solution:
-      "SkillHub connects learners with mentors and peers around specific, practical skills: paid 1-on-1 sessions, zero-fee skill swaps matched by AI, Gemini-generated learning roadmaps, and bookable physical hubs — with payments held in escrow until both sides have delivered.",
-    role: "Founder & lead builder — product direction, architecture, and front-to-back implementation.",
-    tech: ["React", "Vite", "Gemini", "Spring Boot", "PostgreSQL"],
-    challenges: [
-      "Designing a matching model that feels helpful rather than transactional.",
-      "Keeping onboarding light while still capturing enough to make good matches.",
-      "Balancing a Web3 skill-exchange layer without adding friction for everyday users.",
-    ],
-    results: ["A live alpha, publicly reachable at skillhub-alpha.vercel.app."],
-    lessons: [
-      "The matching logic matters less than the quality of the first conversation it creates.",
-      "Removing steps from onboarding did more for engagement than any single feature.",
-    ],
+      "SkillHub brings together mentorship, peer-to-peer skill exchange and knowledge-hub discovery. Its product direction includes AI-assisted learning roadmaps and escrow-supported payments.",
+    role: "Founder and product builder — product direction, architecture and implementation.",
+    tech: ["React", "JavaScript", "Spring Boot", "PostgreSQL", "Gemini API"],
+    challenges: ["Designing useful skill matching and exchange flows.", "Keeping onboarding simple while collecting enough information for relevant matches.", "Making trust and payment protection understandable to users."],
+    results: ["A public alpha prototype is available for review."],
+    lessons: [],
     gallery: [
-      {
-        src: "/assets/shots/skillhub-1.png",
-        alt: "SkillHub's feature grid — mentorship marketplace, zero-fee skill swap, AI learning roadmap, knowledge hub discovery, escrow protection and wallet payouts",
-        caption: "The feature set",
-      },
-      {
-        src: "/assets/shots/skillhub-2.png",
-        alt: "A table comparing SkillHub's 1-on-1 mentorship, pay-per-session pricing and escrow wallet against traditional courses, above the safety and verification section",
-        caption: "Versus traditional courses",
-      },
-      {
-        src: "/assets/shots/skillhub-3.png",
-        alt: "The frequently asked questions section, open on how skill swapping works without money",
-        caption: "FAQs",
-      },
+      { src: "/assets/shots/skillhub-1.png", alt: "SkillHub product features", caption: "The feature set" },
+      { src: "/assets/shots/skillhub-2.png", alt: "SkillHub mentorship and skill exchange comparison", caption: "Mentorship and skill exchange" },
+      { src: "/assets/shots/skillhub-3.png", alt: "SkillHub frequently asked questions", caption: "Frequently asked questions" },
     ],
-    links: [
-      { label: "Try the prototype", url: "https://skillhub-alpha.vercel.app/", icon: "ExternalLink" },
-    ],
-    tags: ["#SkillHub", "#EdTech", "#Building"],
+    links: [{ label: "Try SkillHub alpha", url: "https://skillhub-alpha.vercel.app/", icon: "ExternalLink" }],
+    tags: ["#SkillHub", "#EdTech", "#Skills"],
   },
   {
-    slug: "wale",
-    name: "Wale",
-    tagline: "Apartment hunting without the stress.",
+    slug: "invo-school",
+    name: "Invo School",
+    tagline: "A school management platform for connected school communities.",
     description:
-      "A housing discovery platform designed to help people find apartments without the unnecessary stress and exploitation often associated with traditional house hunting.",
-    category: ["Product", "Web App"],
+      "An education technology product in development for school administrators, teachers, students and parents, bringing school operations and learning workflows into one platform.",
+    category: ["Product", "Web App", "AI"],
     status: "building",
     date: "2026",
-    cover: "/assets/project-wale.svg",
-    coverAlt: "Wale cover artwork",
+    cover: "/assets/ridwan-cover.svg",
+    coverAlt: "Abstract technology artwork for Invo School",
     problem:
-      "Finding an apartment in Nigeria often means agents, hidden fees, and unreliable listings — a stressful, expensive, and opaque process.",
+      "Schools need connected tools for administration, communication, academic records and assessments without relying on disconnected manual processes.",
     solution:
-      "Wale focuses on verified listings, transparent pricing, and a direct discovery flow that reduces the number of middlemen between a person and a place to live.",
-    role: "Product & front-end lead — flows, interface, and discovery experience.",
-    tech: ["React", "Next.js", "REST APIs", "Maps", "PostgreSQL"],
-    challenges: [
-      "Verifying listings without slowing down how quickly they can go live.",
-      "Designing search that works for people who don't know exact areas yet.",
-    ],
+      "Invo School is being developed around school administration and academic workflows. AI-assisted CBT marking is planned as a premium capability; it should not be treated as a completed feature until its end-to-end implementation is verified.",
+    role: "Founder and product builder through INVO Technologies.",
+    tech: ["React", "TypeScript", "Vite", "JavaScript"],
+    challenges: [],
     results: [],
-    lessons: [
-      "Trust is the product — verification is a feature people feel before they can name it.",
-    ],
-    gallery: [
-      { src: "/assets/project-wale-1.svg", alt: "Wale search view", caption: "Map + list discovery" },
-      { src: "/assets/project-wale-2.svg", alt: "Wale listing detail", caption: "Transparent listing" },
-      { src: "/assets/project-wale-3.svg", alt: "Wale onboarding", caption: "Renter onboarding" },
-    ],
-    // No public URL yet, so no link buttons at all rather than a dead "#".
+    lessons: [],
+    gallery: [],
+    links: [{ label: "INVO Technologies", url: "https://www.invo.com.ng/", icon: "Globe" }],
+    tags: ["#InvoSchool", "#EdTech", "#Building"],
+  },
+  {
+    slug: "classpilot",
+    name: "ClassPilot AI",
+    tagline: "Plan, create and deliver better learning events.",
+    description:
+      "An AI-assisted event and masterclass platform designed to help organisers plan programmes, generate teaching materials, build event pages, manage registrations and coordinate communications.",
+    category: ["Product", "AI", "Web App"],
+    status: "building",
+    date: "2026",
+    cover: "/assets/ridwan-cover.svg",
+    coverAlt: "Abstract technology artwork for ClassPilot AI",
+    problem:
+      "Running a masterclass or learning event involves coordinating content, branding, registration, payments, schedules and participant communication across several disconnected tools.",
+    solution:
+      "ClassPilot AI brings event planning and delivery workflows together. The current repository includes event workspaces, AI-assisted learning-content generation, a website builder, registration and payment workflows, and communication integrations. The learning portal, assessment workflows and production hardening remain on the roadmap.",
+    role: "Product owner and lead developer.",
+    tech: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Paystack", "Resend", "WhatsApp Cloud API", "AI provider integrations"],
+    challenges: ["Keeping AI-generated content editable and versioned.", "Separating event-organisation workflows from learner-facing features.", "Ensuring payment and communication integrations report only verified outcomes."],
+    results: ["Public source repository with a phased implementation roadmap and CI workflow."],
+    lessons: [],
+    gallery: [],
+    links: [{ label: "View ClassPilot AI on GitHub", url: "https://github.com/belloxii/classpilot", icon: "Github" }],
+    tags: ["#ClassPilotAI", "#EdTech", "#AI", "#Masterclasses"],
+    featured: true,
+  },
+  {
+    slug: "wowgaim",
+    name: "WOWgAIm",
+    tagline: "Create. Play. Compete. Where games become social.",
+    description:
+      "A social gaming platform where creators can build and host interactive games and timed trivia challenges, while participants join games and follow live results.",
+    category: ["Product", "AI", "Web App"],
+    status: "building",
+    date: "2026",
+    cover: "/assets/ridwan-cover.svg",
+    coverAlt: "Abstract technology artwork for WOWgAIm",
+    problem:
+      "Interactive quizzes and social game challenges are often fragmented across separate tools for publishing, joining, hosting and displaying results.",
+    solution:
+      "WOWgAIm is being developed as a unified creator-and-player experience, with game-code joining, timed questions, live participant updates, a real-time leaderboard and a big-screen host mode.",
+    role: "Product owner and lead developer.",
+    tech: ["Next.js", "React", "TypeScript", "NestJS", "PostgreSQL", "Prisma", "Socket.IO", "Docker Compose"],
+    challenges: ["Designing reliable real-time game sessions and leaderboards.", "Keeping the frontend and backend in one easy-to-run npm-workspaces monorepo.", "Handling timed questions and host controls consistently across player and big-screen views."],
+    results: ["Public TypeScript monorepo with frontend, backend, database infrastructure and a documented local development workflow."],
+    lessons: [],
+    gallery: [],
+    links: [{ label: "View WOWgAIm on GitHub", url: "https://github.com/belloxii/wowgaim", icon: "Github" }],
+    tags: ["#WOWgAIm", "#Gaming", "#TypeScript", "#RealTime"],
+    featured: true,
+  },
+  {
+    slug: "learnflow-ai",
+    name: "LearnFlow AI",
+    tagline: "Autonomous agents for learning sessions and programmable payments.",
+    description:
+      "An agentic learning marketplace prototype in which specialised AI agents plan learning goals, discover providers, apply spending policies, create bookings and coordinate payment settlement.",
+    category: ["AI", "Web App", "Web3"],
+    status: "building",
+    date: "2026",
+    cover: "/assets/ridwan-cover.svg",
+    coverAlt: "Abstract technology artwork for LearnFlow AI",
+    problem:
+      "Finding a suitable learning provider, arranging a session and handling payment protection can require several manual steps across disconnected services.",
+    solution:
+      "LearnFlow AI demonstrates a seven-agent workflow backed by a real marketplace database and programmable USDC transfers on Arc testnet through Circle developer-controlled wallets. The session-outcome signal is demo-supplied, and the repository documents which parts are real and which remain simulated.",
+    role: "Builder — agent workflow, marketplace integration and payment/escrow implementation.",
+    tech: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Anthropic API", "Circle Developer-Controlled Wallets", "viem", "Arc testnet", "Solidity"],
+    challenges: ["Keeping financial authorisation in a deterministic policy engine rather than delegating it to an LLM.", "Separating marketplace, agent orchestration and blockchain responsibilities.", "Documenting simulated inputs and testnet limitations clearly."],
+    results: ["Public repository with architecture, security, testing and real-versus-simulated documentation.", "Arc testnet escrow contract and USDC transaction flows are documented in the project."],
+    lessons: [],
+    gallery: [],
+    links: [{ label: "View LearnFlow AI on GitHub", url: "https://github.com/belloxii/LearnFlow-AI", icon: "Github" }],
+    tags: ["#LearnFlowAI", "#AIagents", "#Arc", "#USDC"],
+  },
+  {
+    slug: "vyro",
+    name: "VYRO",
+    tagline: "Create. Remix. Discover.",
+    description:
+      "An early-stage product concept for an AI-powered social platform focused on creating, remixing and discovering visual content.",
+    category: ["Product", "AI", "Web App"],
+    status: "idea",
+    date: "2026",
+    cover: "/assets/ridwan-cover.svg",
+    coverAlt: "Abstract technology artwork for VYRO",
+    problem:
+      "Creators need a simple social experience that connects AI-assisted visual creation with discovery and remixing.",
+    solution:
+      "VYRO explores a social workflow for AI-generated images and videos, including creator publishing, remix permissions and discovery. This is an early concept, not a completed or deployed product.",
+    role: "Product concept and early-stage product direction.",
+    tech: ["AI media workflows", "Social product design"],
+    challenges: [],
+    results: [],
+    lessons: [],
+    gallery: [],
     links: [],
-    tags: ["#Wale", "#PropTech", "#Nigeria"],
+    tags: ["#VYRO", "#CreativeAI", "#Concept"],
   },
 ];
