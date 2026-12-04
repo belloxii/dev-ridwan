@@ -69,11 +69,12 @@ export async function POST(request: Request) {
 
   if (action === "like") {
     if (payload.liked) {
-      const { error } = await supabase.from("post_engagements").upsert(
-        { post_id: postId, visitor_name: name, visitor_email: email, action: "like" },
-        { onConflict: "post_id,visitor_email,action", ignoreDuplicates: true },
-      );
-      if (error) return NextResponse.json({ error: "Could not save your like." }, { status: 503 });
+      const { error } = await supabase
+        .from("post_engagements")
+        .insert({ post_id: postId, visitor_name: name, visitor_email: email, action: "like" });
+      if (error && error.code !== "23505") {
+        return NextResponse.json({ error: "Could not save your like." }, { status: 503 });
+      }
     } else {
       const { error } = await supabase
         .from("post_engagements")
