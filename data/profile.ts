@@ -15,7 +15,7 @@ export const profile: Profile = {
     "I'm a Computer Science graduate from the University of Ilorin and an AI-Native Full-Stack Engineer, software developer, data analyst and technology entrepreneur. I build practical software products across full-stack web development, backend systems, data-driven workflows, AI integrations and automation.\n\nI founded INVO Technologies, where I lead product direction and hands-on development across products including COOPR8, a cooperative finance SaaS platform, Invo School and other digital products. I also build and explore WOWgAIm, a social trivia and challenge platform; ClassPilot AI, for planning and managing learning events; VYRO, an AI-powered visual social concept; and TrustReport, a community incident-reporting proof of concept.\n\nI'm strengthening my Python, full-stack engineering and applied AI skills through the Talent Nation Learn@Earn Fellowship, applying what I learn through practical projects and documented problem-solving exercises.",
   avatar: "https://avatars.githubusercontent.com/u/34549834?v=4",
   avatarAlt: "Ridwan Bello's GitHub profile picture",
-  cover: "/assets/ridwan-cover.svg",
+  cover: "/assets/ridwan-cover-2026.svg",
   stats: {
     projects: 10,
     products: 6,
