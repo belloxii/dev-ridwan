@@ -4,20 +4,20 @@ import type { Profile } from "@/lib/types";
 export const profile: Profile = {
   name: "Ridwan Bello",
   handle: "@belloxii",
-  headline: "AI-Native Full-Stack Engineer | Software Developer",
+  headline: "AI-Native Full-Stack Engineer | Software Developer | Data Analyst | Technology Entrepreneur",
   location: "Ilorin, Kwara State, Nigeria",
   locationFlag: "🇳🇬",
   status: "Open to AI & software engineering opportunities",
   statusLive: true,
   bio:
-    "I build practical software products that solve real-world problems. My work spans full-stack development, backend systems, data workflows and AI integrations, with a growing focus on LLM-powered applications and automation.",
+    "I build practical software products that solve real problems. My work spans full-stack web development, data-driven systems, AI integrations and automation.",
   longBio:
-    "I'm a Computer Science graduate from the University of Ilorin and a software developer working across Java, Spring Boot, JavaScript, TypeScript, React, Python and SQL. Since 2021, I've worked in the ICT Unit at Kwara State TESCOM, supporting ICT operations, staff-data processing, reporting and digital workflows. My work has included promotion-letter processing for more than 7,000 staff and confirmation documentation for 1,942 Level 8 officers.\n\nI also founded INVO Technologies, where I build products including COOPR8, a cooperative-finance SaaS platform, and Invo School. My current projects explore education technology, social gaming and agentic AI. In COOPR8, I integrated Google's Gemini API into a document-scanning workflow for OCR and data-field organisation. I'm currently developing my capabilities as an AI-Native Full-Stack Engineer through the Learn@Earn Fellowship at Talent Nation.",
+    "I'm a Computer Science graduate from the University of Ilorin and an AI-Native Full-Stack Engineer, software developer, data analyst and technology entrepreneur. I build practical software products across full-stack web development, backend systems, data-driven workflows, AI integrations and automation.\n\nI founded INVO Technologies, where I lead product direction and hands-on development across products including COOPR8, a cooperative finance SaaS platform, Invo School and other digital products. I also build and explore WOWgAIm, a social trivia and challenge platform; ClassPilot AI, for planning and managing learning events; VYRO, an AI-powered visual social concept; and TrustReport, a community incident-reporting proof of concept.\n\nI'm strengthening my Python, full-stack engineering and applied AI skills through the Talent Nation Learn@Earn Fellowship, applying what I learn through practical projects and documented problem-solving exercises.",
   avatar: "https://avatars.githubusercontent.com/u/34549834?v=4",
   avatarAlt: "Ridwan Bello's GitHub profile picture",
   cover: "/assets/ridwan-cover.svg",
   stats: {
-    projects: 9,
+    projects: 10,
     products: 6,
     collaborations: 0,
     hackathons: 0,
@@ -36,7 +36,7 @@ export const profile: Profile = {
     { label: "X", handle: "@belloxii", url: "https://www.x.com/belloxii", icon: "Twitter" },
     { label: "WhatsApp", handle: "Chat on WhatsApp", url: "https://wa.me/2348101237991", icon: "WhatsApp" },
   ],
-  email: "",
+  email: "ridwanbelloxi@gmail.com",
   contact: {
     availability: "Open to AI engineering internships, software engineering roles and meaningful collaborations",
     responseTime: "Usually replies within a day",
