@@ -103,7 +103,7 @@ export const projects: Project[] = [
       "People seeking practical skills often struggle to find relevant guidance, while people with useful knowledge need accessible ways to teach, exchange skills and earn from their expertise.",
     solution:
       "SkillHub brings together mentorship, peer-to-peer skill exchange and knowledge-hub discovery. Its product direction includes AI-assisted learning roadmaps and escrow-supported payments.",
-    role: "Founder and product builder — product direction, architecture and implementation.",
+    role: "Founder and product builder  -  product direction, architecture and implementation.",
     tech: ["React", "JavaScript", "Spring Boot", "PostgreSQL", "Gemini API"],
     challenges: ["Designing useful skill matching and exchange flows.", "Keeping onboarding simple while collecting enough information for relevant matches.", "Making trust and payment protection understandable to users."],
     results: ["A public alpha prototype is available for review."],
@@ -205,7 +205,7 @@ export const projects: Project[] = [
       "Finding a suitable learning provider, arranging a session and handling payment protection can require several manual steps across disconnected services.",
     solution:
       "LearnFlow AI demonstrates a seven-agent workflow backed by a real marketplace database and programmable USDC transfers on Arc testnet through Circle developer-controlled wallets. The session-outcome signal is demo-supplied, and the repository documents which parts are real and which remain simulated.",
-    role: "Builder — agent workflow, marketplace integration and payment/escrow implementation.",
+    role: "Builder  -  agent workflow, marketplace integration and payment/escrow implementation.",
     tech: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Anthropic API", "Circle Developer-Controlled Wallets", "viem", "Arc testnet", "Solidity"],
     challenges: ["Keeping financial authorisation in a deterministic policy engine rather than delegating it to an LLM.", "Separating marketplace, agent orchestration and blockchain responsibilities.", "Documenting simulated inputs and testnet limitations clearly."],
     results: ["Public repository with architecture, security, testing and real-versus-simulated documentation.", "Arc testnet escrow contract and USDC transaction flows are documented in the project."],
