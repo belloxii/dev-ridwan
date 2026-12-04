@@ -46,12 +46,12 @@ function ago(iso: string): string {
 }
 
 /**
- * The chat inbox — conversations from the public site, and replies to them.
+ * The chat inbox  -  conversations from the public site, and replies to them.
  *
  * A sibling of the eight content editors rather than a ninth one: messages aren't
  * site content, so they never enter the overrides document, the `normalize`
- * pipeline, or the save bar. Everything here is immediate — a reply is sent when
- * you press Enter, not when you press Save — which is why this section has no
+ * pipeline, or the save bar. Everything here is immediate  -  a reply is sent when
+ * you press Enter, not when you press Save  -  which is why this section has no
  * dirty state of its own.
  *
  * Refreshes every five seconds rather than holding a socket. The reason is in
@@ -201,7 +201,7 @@ export function InboxEditor() {
         prev.map((t) => (t.id === activeId ? { ...t, owner_unread: 0 } : t)),
       );
     } catch {
-      setError("That reply didn't send — check your connection.");
+      setError("That reply didn't send  -  check your connection.");
     } finally {
       setSending(false);
     }
@@ -243,7 +243,7 @@ export function InboxEditor() {
   return (
     <div>
       <SectionIntro title="Inbox">
-        Conversations from the contact section of the public site. Replies send immediately —
+        Conversations from the contact section of the public site. Replies send immediately  - 
         there&apos;s nothing here to save.
       </SectionIntro>
 
@@ -359,7 +359,7 @@ export function InboxEditor() {
                         <Icon name={active.verified ? "ShieldCheck" : "UserRound"} size={11} />
                         {active.verified
                           ? "Email verified by Google"
-                          : "Email not verified — they typed it in"}
+                          : "Email not verified  -  they typed it in"}
                       </p>
                     </div>
                   </div>
@@ -457,8 +457,8 @@ function VisitorAvatar({ thread, size }: { thread: Thread; size: number }) {
 /**
  * Why the inbox is empty, when it is.
  *
- * An unconfigured chat isn't an error — the public site falls back to its demo
- * form and carries on — but a silent empty list would be indistinguishable from
+ * An unconfigured chat isn't an error  -  the public site falls back to its demo
+ * form and carries on  -  but a silent empty list would be indistinguishable from
  * "nobody has written". So name the missing variable, and say plainly which
  * notification channels are live.
  */
@@ -499,7 +499,7 @@ function ConfigNotice({
       {status.detail}
       {channels.length > 0 ? (
         <span className="text-text-muted">
-          You&apos;re pinged by {channels.join(" and ")} — once per conversation every 10
+          You&apos;re pinged by {channels.join(" and ")}  -  once per conversation every 10
           minutes, without the message text.
         </span>
       ) : (
