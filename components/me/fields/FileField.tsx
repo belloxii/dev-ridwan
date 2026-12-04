@@ -18,7 +18,7 @@ export interface FileFieldProps {
   className?: string;
 }
 
-/** A document — the résumé. Paste a URL or upload a PDF. */
+/** A document  -  the résumé. Paste a URL or upload a PDF. */
 export function FileField({
   label,
   value,
