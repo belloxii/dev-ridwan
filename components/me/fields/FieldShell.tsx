@@ -9,7 +9,7 @@ import { cn } from "@/lib/cn";
  * Label + hint + error wrapper shared by every field in the editor, following
  * the same pattern as the public contact form so the two look related.
  *
- * `useFieldId()` gives each field a stable id for its `<label for>` — `useId()`
+ * `useFieldId()` gives each field a stable id for its `<label for>`  -  `useId()`
  * is deliberate: it is identical on the server and the client, unlike a counter
  * or a random string.
  */
