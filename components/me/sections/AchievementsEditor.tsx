@@ -15,7 +15,7 @@ import type { Achievement } from "@/lib/types";
 import { Row, SectionIntro } from "./Layout";
 
 /**
- * Achievements — the wall on the Achievements tab.
+ * Achievements  -  the wall on the Achievements tab.
  *
  * The wall prints a "Sample" badge on any entry flagged as one, and says at the
  * top that those are placeholders. That switch is the difference between a
@@ -34,7 +34,7 @@ export function AchievementsEditor({
     <div>
       <SectionIntro title="Achievements">
         Awards, programs, certifications and talks. Anything you haven&apos;t actually done yet belongs
-        with <span className="font-medium text-text">Mark as sample</span> switched on — the wall then
+        with <span className="font-medium text-text">Mark as sample</span> switched on  -  the wall then
         labels it as a placeholder instead of a claim.
       </SectionIntro>
 
@@ -93,7 +93,7 @@ export function AchievementsEditor({
                 value={item.url ?? ""}
                 onChange={(url) => patch({ url: url || undefined })}
                 type="url"
-                hint="optional — proof or write-up"
+                hint="optional  -  proof or write-up"
                 placeholder="https://…"
               />
               <IconField label="Icon" value={item.icon} onChange={(icon) => patch({ icon })} />
