@@ -18,7 +18,7 @@
   --text-muted: 96 100 116;   /* secondary text */
   --text-faint: 140 144 160;  /* tertiary text */
 
-  /* Accent — a single sophisticated indigo→violet hue */
+  /* Accent  -  a single sophisticated indigo→violet hue */
   --accent: 99 78 241;        /* #634EF1 */
   --accent-strong: 79 60 214;
   --accent-soft: 238 236 254;
@@ -196,7 +196,7 @@ body {
 }
 
 /* ============================================================
-   Motion — respect user preference
+   Motion  -  respect user preference
    ============================================================ */
 @media (prefers-reduced-motion: reduce) {
   *,
