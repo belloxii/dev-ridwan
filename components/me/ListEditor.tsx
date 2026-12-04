@@ -26,7 +26,7 @@ export interface ListEditorProps<T> {
  * One array editor for every list in the site: add, remove, reorder, collapse.
  *
  * Rows collapse by default because several domains have long entries and a page
- * of thirty expanded forms is unusable. Reordering matters as much as editing —
+ * of thirty expanded forms is unusable. Reordering matters as much as editing  - 
  * these arrays render in order, so this is how the owner controls what appears
  * first.
  *
