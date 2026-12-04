@@ -58,7 +58,7 @@ export function MediaLightbox({
           onClick={onClose}
           role="dialog"
           aria-modal="true"
-          aria-label={`${item.title} — media viewer`}
+          aria-label={`${item.title}  -  media viewer`}
         >
           {/* Close */}
           <button
