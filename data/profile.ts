@@ -18,7 +18,7 @@ export const profile: Profile = {
   cover: "/assets/ridwan-cover.svg",
   stats: {
     projects: 9,
-    products: 4,
+    products: 6,
     collaborations: 0,
     hackathons: 0,
     yearsBuilding: "5+",
