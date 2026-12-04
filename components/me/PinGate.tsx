@@ -111,7 +111,7 @@ export function PinGate({ reason }: { reason?: string }) {
         )}
 
         <p className="mt-5 border-t border-border pt-4 text-xs leading-relaxed text-text-faint">
-          This page is <code className="text-text-muted">noindex</code> but reachable by URL — the
+          This page is <code className="text-text-muted">noindex</code> but reachable by URL  -  the
           PIN is the only barrier, and there is no recovery if it&apos;s forgotten. Attempts are rate
           limited.
         </p>
