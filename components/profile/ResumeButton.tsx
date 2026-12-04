@@ -5,7 +5,7 @@ import { Icon } from "@/components/ui/Icon";
 import { cn } from "@/lib/cn";
 
 /**
- * Link to the résumé — or nothing at all.
+ * Link to the résumé  -  or nothing at all.
  *
  * Renders `null` until a résumé has actually been added in `/me`. A visible
  * "Resume" button that leads to a 404 is worse than no button, so the absence
