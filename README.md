@@ -378,7 +378,7 @@ The committed content under `data/` is the public portfolio's source of truth.
 
 - `data/profile.ts` contains Ridwan Bello's profile, professional summary, social links and current focus.
 - `data/projects.ts` lists launched products, active builds and early concepts. The status on each project is intentional: roadmap items are not presented as completed features.
-- `data/experience.ts` contains the TESCOM ICT/data role, INVO Technologies founder experience and the Talent Nation Learn2Earn Fellowship.
+- `data/experience.ts` contains INVO Technologies founder experience and the Talent Nation Learn2Earn Fellowship.
 - `data/skills.ts` groups languages, frontend, backend, AI and deployment skills.
 - `data/achievements.ts` contains confirmed programme participation only; placeholder awards and certificates have been removed.
 - `data/posts.ts` contains project updates and documented learning milestones. Engagement counters start at zero rather than displaying invented likes, comments or shares.
