@@ -20,12 +20,12 @@ import type { Project, ProjectGalleryItem, ProjectLink } from "@/lib/types";
 import { Group, Row, SectionIntro } from "./Layout";
 
 /**
- * Projects — the grid on the Projects tab and every `/projects/<slug>` page.
+ * Projects  -  the grid on the Projects tab and every `/projects/<slug>` page.
  *
  * The slug is the page's URL, which makes it the one field here with a
  * consequence outside the site: change it and any link anyone already has stops
  * working. It's editable anyway (a typo in a URL is worth fixing), but it says so,
- * and a collision with another project is flagged before it can be saved — two
+ * and a collision with another project is flagged before it can be saved  -  two
  * projects sharing a slug would make one of them unreachable.
  */
 export function ProjectsEditor({
@@ -78,7 +78,7 @@ export function ProjectsEditor({
                   placeholder="my-project"
                   error={
                     duplicate
-                      ? "Another project already uses this slug — one of them would become unreachable."
+                      ? "Another project already uses this slug  -  one of them would become unreachable."
                       : drifted
                         ? "Only lowercase letters, numbers and dashes survive saving."
                         : undefined
@@ -169,7 +169,7 @@ export function ProjectsEditor({
                   label="Results"
                   value={item.results}
                   onChange={(results) => patch({ results })}
-                  hint="one per line — only what you can point at"
+                  hint="one per line  -  only what you can point at"
                   placeholder={"Shipped in six weeks\nUsed by the pilot group"}
                 />
                 <LinesField
