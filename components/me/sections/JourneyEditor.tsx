@@ -15,7 +15,7 @@ import type { JourneyMilestone, Project } from "@/lib/types";
 import { Row, SectionIntro } from "./Layout";
 
 /**
- * The journey timeline — milestones on the Journey tab.
+ * The journey timeline  -  milestones on the Journey tab.
  *
  * "Current" marks the entry the timeline highlights as where you are now. More
  * than one is allowed by the type but reads as a mistake, so it's worth keeping to
