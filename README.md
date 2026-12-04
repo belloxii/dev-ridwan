@@ -284,19 +284,19 @@ which is where it's visible.
    and shares. Visitors are asked for their name and email once per browser; likes are
    counted once per email per post, while each completed share is recorded. Their
    details are not displayed publicly.
-3. **Copy three keys** from Project Settings → API into `.env.local`:
+4. **Copy three keys** from Project Settings → API into `.env.local`:
    `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`.
-4. **Turn on Google** (optional  -  guests work without it):
+5. **Turn on Google** (optional  -  guests work without it):
    - Google Cloud Console → APIs & Services → Credentials → **Create OAuth client ID** →
      *Web application*. Add Supabase's callback URL (shown in step 5) as an authorised
      redirect URI.
    - Supabase → Authentication → **Providers → Google** → paste the client ID and secret.
      **The client ID and secret go into Supabase, not into this app**  -  this codebase never
      sees them.
-5. **Add your redirect URLs**: Supabase → Authentication → **URL Configuration** → Redirect
+6. **Add your redirect URLs**: Supabase → Authentication → **URL Configuration** → Redirect
    URLs. Add `http://localhost:3000/**` and `https://your-domain/**`. Miss this and
    sign-in completes at Google and then has nowhere to come back to.
-6. Optionally add the notification keys below, so you find out without watching `/me`.
+7. Optionally add the notification keys below, so you find out without watching `/me`.
 
 ### Security model, in one paragraph
 
