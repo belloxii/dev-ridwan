@@ -149,7 +149,7 @@ export const projects: Project[] = [
     name: "RAGUP",
     tagline: "A personal hands-on project for learning RAG engineering with Python.",
     description:
-      "A personal learning and development project in which I am learning Python, Django, FastAPI and Retrieval-Augmented Generation by building a working application. The planned architecture pairs Django for the main web application with FastAPI for API services, Gemini as the initial AI provider, and Docker for a reproducible development environment. RAGUP is not intended to be a learning platform or teaching product for users.",
+      "A personal learning and development project in which I am learning Python, Django, FastAPI and Retrieval-Augmented Generation by building an application. The planned architecture pairs Django for the main web application with FastAPI for API services, a future Gemini integration, and Docker for a reproducible development environment. RAGUP is not intended to be a learning platform or teaching product for users.",
     category: ["AI", "Web App", "Product"],
     status: "building",
     date: "2026",
@@ -158,9 +158,9 @@ export const projects: Project[] = [
     problem:
       "I want to understand retrieval-augmented generation beyond tutorials and theory. Building a complete application gives me a practical way to learn the architecture, experiment with each stage of the pipeline and strengthen my Python and AI engineering skills.",
     solution:
-      "I am developing RAGUP as a practical learning exercise covering document ingestion, chunking, embeddings, retrieval, context assembly and Gemini-powered responses. Django will provide the main web application, FastAPI will expose service endpoints, and Docker will support local development. The application is the project I am building to learn these technologies; teaching users is not its purpose.",
+      "I am developing RAGUP as a practical learning exercise to understand document ingestion, chunking, embeddings, retrieval, context assembly and grounded responses. Django is planned for the main web application, FastAPI for service endpoints, and Docker for local development. Gemini integration is planned for a later phase and is not presented as an implemented capability. The application is the project I am building to learn these technologies; teaching users is not its purpose.",
     role: "Project owner and lead developer. Initial architecture and implementation are beginning.",
-    tech: ["Python", "Django", "FastAPI", "Gemini API", "Docker", "RAG", "Vector Search"],
+    tech: ["Python", "Django", "FastAPI", "Docker", "RAG concepts", "Vector Search (planned)"],
     challenges: [
       "Designing a clear boundary between the Django application and FastAPI services.",
       "Understanding, implementing and testing each stage of the RAG pipeline as I learn.",
@@ -170,7 +170,7 @@ export const projects: Project[] = [
     lessons: [],
     gallery: [],
     links: [{ label: "View RAGUP on GitHub", url: "https://github.com/belloxii/ragup", icon: "Github" }],
-    tags: ["#RAGUP", "#Python", "#Django", "#FastAPI", "#Gemini", "#RAG"],
+    tags: ["#RAGUP", "#Python", "#Django", "#FastAPI", "#RAG"],
     featured: true,
   },
   {
