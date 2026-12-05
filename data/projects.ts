@@ -149,7 +149,7 @@ export const projects: Project[] = [
     name: "RAGUP",
     tagline: "A personal hands-on project for learning RAG engineering with Python.",
     description:
-      "A personal learning and development project in which I am learning Python, Django, FastAPI and Retrieval-Augmented Generation by building an application. The planned architecture pairs Django for the main web application with FastAPI for API services, a future Gemini integration, and Docker for a reproducible development environment. RAGUP is not intended to be a learning platform or teaching product for users.",
+      "A personal hands-on learning project for Python, Django, FastAPI and Retrieval-Augmented Generation. Its completed Phase 1 foundation includes Docker Compose for a reproducible local development environment, Django and FastAPI entry points, environment configuration, tests and CI. Gemini integration is planned for a later phase. RAGUP is the application I am building to learn these technologies, not a learning platform or teaching product for users.",
     category: ["AI", "Experiment"],
     status: "building",
     date: "2026",
@@ -158,15 +158,15 @@ export const projects: Project[] = [
     problem:
       "I want to understand retrieval-augmented generation beyond tutorials and theory. Building a complete application gives me a practical way to learn the architecture, experiment with each stage of the pipeline and strengthen my Python and AI engineering skills.",
     solution:
-      "I am developing RAGUP as a practical learning exercise to understand document ingestion, chunking, embeddings, retrieval, context assembly and grounded responses. Django is planned for the main web application, FastAPI for service endpoints, and Docker for local development. Gemini integration is planned for a later phase and is not presented as an implemented capability. The application is the project I am building to learn these technologies; teaching users is not its purpose.",
-    role: "Project owner and lead developer. Initial architecture and implementation are beginning.",
+      "I am building RAGUP to learn document ingestion, chunking, embeddings, retrieval, context assembly and grounded responses through practical implementation. The Phase 1 foundation is complete: Docker Compose provides the local development environment, with Django and FastAPI entry points, environment configuration, tests and CI. The main Django application, FastAPI service capabilities and RAG pipeline are planned for subsequent phases. Gemini integration is also planned for a later phase and is not presented as implemented. The application is the project I am building to learn these technologies; teaching users is not its purpose.",
+    role: "Project owner and lead developer. Completed the Phase 1 foundation and continuing with the next implementation phases.",
     tech: ["Python", "Django", "FastAPI", "Docker", "RAG concepts", "Vector Search (planned)"],
     challenges: [
       "Designing a clear boundary between the Django application and FastAPI services.",
       "Understanding, implementing and testing each stage of the RAG pipeline as I learn.",
       "Keeping the development environment reproducible with Docker.",
     ],
-    results: ["Project repository created. Initial implementation is planned and underway."],
+    results: ["Completed Phase 1 foundation: Docker Compose, Django and FastAPI entry points, environment configuration, automated tests and CI."],
     lessons: [],
     gallery: [],
     links: [{ label: "View RAGUP on GitHub", url: "https://github.com/belloxii/ragup", icon: "Github" }],
@@ -229,7 +229,7 @@ export const projects: Project[] = [
     tagline: "Autonomous agents for learning sessions and programmable payments.",
     description:
       "An agentic learning marketplace prototype in which specialised AI agents plan learning goals, discover providers, apply spending policies, create bookings and coordinate payment settlement.",
-    category: ["AI", "Web App", "Web3"],
+    category: ["AI", "Experiment"],
     status: "building",
     date: "2026",
     cover: "/assets/ridwan-cover.svg",
