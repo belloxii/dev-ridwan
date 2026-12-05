@@ -8,7 +8,7 @@ export const experience: ExperienceEntry[] = [
     period: "August 2026  -  Present",
     type: "personal",
     description:
-      "Founded a software venture focused on building practical digital products. Lead product direction and hands-on development across cooperative finance, education and other software products.",
+      "Founded a software venture focused on building human-centric digital solutions tailored to the needs, workflows and ambitions of users and organisations. Lead product direction and hands-on development across cooperative finance, education and other software products.",
     achievements: [
       "Built and deployed COOPR8, a cooperative finance management SaaS platform.",
       "Developing Invo School and other digital products under the INVO umbrella.",
