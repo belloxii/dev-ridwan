@@ -78,7 +78,7 @@ export const projects: Project[] = [
     problem:
       "Learners preparing for major examinations need accessible ways to practise questions and build familiarity with exam-style assessments.",
     solution:
-      "Invo CBT provides a focused JAMB and WAEC practice experience. The desktop version is deployed; this listing does not imply that every planned platform or feature is complete.",
+      "Invo CBT provides a focused JAMB and WAEC practice experience through a deployed web application. The live web version is available at https://invo-cbt.vercel.app/; this description refers to the deployed web application and does not imply that every planned feature is complete.",
     role: "Product owner and developer through INVO Technologies.",
     tech: ["Application development", "Question-based learning", "Git"],
     challenges: [],
