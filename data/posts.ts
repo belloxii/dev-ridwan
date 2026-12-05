@@ -81,7 +81,7 @@ export const posts: Post[] = [
     authorAvatar: profile.avatar,
     date: "2026-12-04",
     text:
-      "A progress update from my Talent Nation Learn@Earn Fellowship: I've completed the five-tier Digital Translator Python mission. The work covered writing clear instructions, designing an ATM algorithm, building a calculator around input-processing-output, understanding data types and digital representation, and planning the architecture of an online store. It was a useful exercise in breaking problems down, expressing logic clearly and connecting programming concepts to practical systems. I'm continuing to build my Python and problem-solving foundations through hands-on work.",
+      "A learning update as I prepare for opportunities through Talent Nation - Learn2Earn. I've completed the technical assessment covering algorithms, artificial intelligence, generative AI, machine learning and critical thinking for the Full-Stack Software Developer track. I'm continuing to strengthen my Python, software engineering and problem-solving foundations through hands-on projects and consistent practice.",
     tags: ["#TalentNation", "#Learn2Earn", "#Python", "#DigitalTranslator", "#ProblemSolving"],
     likes: 0,
     comments: 0,
