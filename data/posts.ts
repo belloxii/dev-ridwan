@@ -32,7 +32,7 @@ export const posts: Post[] = [
     date: "2026-12-04",
     projectSlug: "ragup",
     text:
-      "Starting RAGUP, a hands-on project to learn how retrieval-augmented generation systems work by building one. The planned stack brings together Python, Django for the main web application, FastAPI for API services, Gemini as the initial AI provider and Docker for the development environment. RAGUP is intended for both learners and developers, with the goal of making each part of the RAG pipeline practical to explore, from document ingestion and chunking to retrieval and grounded responses. I will be building it in phases and documenting what I learn along the way.",
+      "I'm building RAGUP as my personal, hands-on learning project to strengthen my skills in Python, Django, FastAPI and AI engineering. Rather than creating a platform to teach users, I'm using the process of developing a working Retrieval-Augmented Generation (RAG) application to learn the technologies from the ground up. The planned stack includes Django for the main web application, FastAPI for API services, Gemini as the initial AI provider and Docker for the development environment. As I build, I'll practise document ingestion, text chunking, embeddings, vector search, retrieval and grounded AI responses. I'll work through the implementation phase by phase, test what I build, document the concepts and share the lessons from the process.",
     tags: ["#RAGUP", "#Python", "#Django", "#FastAPI", "#Gemini", "#Docker", "#RAG", "#BuildingInPublic"],
     likes: 0,
     comments: 0,
