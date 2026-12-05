@@ -12,7 +12,7 @@ export const projects: Project[] = [
     tagline: "Building practical digital products for businesses and institutions.",
     description:
       "A Nigerian software venture founded in 2020 and formally registered in 2026 to design, build and operate user-centred digital products, including cooperative finance and education technology solutions.",
-    category: ["Product", "Web App"],
+    category: ["Web App"],
     status: "launched",
     date: "2020",
     cover: "/assets/shots/invo-cover.png",
@@ -150,7 +150,7 @@ export const projects: Project[] = [
     tagline: "A personal hands-on project for learning RAG engineering with Python.",
     description:
       "A personal learning and development project in which I am learning Python, Django, FastAPI and Retrieval-Augmented Generation by building an application. The planned architecture pairs Django for the main web application with FastAPI for API services, a future Gemini integration, and Docker for a reproducible development environment. RAGUP is not intended to be a learning platform or teaching product for users.",
-    category: ["AI", "Web App", "Product"],
+    category: ["AI", "Experiment"],
     status: "building",
     date: "2026",
     cover: "/assets/ridwan-cover-2026.svg",
@@ -253,7 +253,7 @@ export const projects: Project[] = [
     tagline: "Create. Remix. Discover.",
     description:
       "An early-stage product concept for an AI-powered social platform focused on creating, remixing and discovering visual content.",
-    category: ["Product", "AI", "Web App"],
+    category: ["AI", "Experiment"],
     status: "idea",
     date: "2026",
     cover: "/assets/ridwan-cover.svg",
