@@ -31,7 +31,7 @@ export const projects: Project[] = [
       { src: "/assets/shots/invo-2.png", alt: "INVO Technologies product portfolio", caption: "Product portfolio" },
       { src: "/assets/shots/invo-3.png", alt: "INVO Technologies services", caption: "Services" },
     ],
-    links: [{ label: "Visit INVO Technologies", url: "https://invoit.top/", icon: "Globe" }],
+    links: [{ label: "Visit INVO Technologies", url: "https://www.invoit.top/", icon: "Globe" }],
     tags: ["#INVO", "#Software", "#Nigeria"],
     featured: false,
   },
@@ -141,7 +141,7 @@ export const projects: Project[] = [
     results: [],
     lessons: [],
     gallery: [],
-    links: [{ label: "INVO Technologies", url: "https://invoit.top/", icon: "Globe" }],
+    links: [{ label: "INVO Technologies", url: "https://www.invoit.top/", icon: "Globe" }],
     tags: ["#InvoSchool", "#EdTech", "#Building"],
   },
   {
