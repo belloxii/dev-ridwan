@@ -1,33 +1,16 @@
 "use client";
 
-import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { ChatSection } from "@/components/chat/ChatSection";
 import { useContent } from "@/components/providers/ContentProvider";
-import { Field, inputCls } from "@/components/ui/Field";
 import { Icon } from "@/components/ui/Icon";
-import { chatConfigured } from "@/lib/chat/supabase";
-import { cn } from "@/lib/cn";
-
-interface Errors {
-  name?: string;
-  email?: string;
-  message?: string;
-}
-
-const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 /**
- * The contact block: ways to reach me on the left, a conversation on the right.
- *
- * What sits on the right depends on whether there's a backend behind it. With
- * Supabase configured it's a real chat; without it, it's the validated demo form
- * this site shipped with, which says in plain words that nothing was sent. The
- * one thing it must never do is imply a message reached someone when it didn't  - 
- * so the fallback isn't a degraded chat, it's the honest form.
+ * Direct contact options only. There is deliberately no pretend form:
+ * visitors can open an email draft or start a WhatsApp conversation.
  */
 export function ContactSection() {
   const { profile } = useContent();
+  const whatsapp = profile.socials.find((social) => social.label === "WhatsApp");
+  const emailHref = `mailto:${profile.email}?subject=${encodeURIComponent("Portfolio enquiry")}`;
 
   return (
     <section id="contact" className="scroll-mt-24">
@@ -42,171 +25,77 @@ export function ContactSection() {
         </div>
 
         <div className="grid gap-6 p-6 sm:p-8 lg:grid-cols-5">
-          {/* Contact options */}
           <div className="space-y-3 lg:col-span-2">
-            <h3 className="text-sm font-semibold text-text">Reach me directly</h3>
-            {profile.socials.map((s) => (
+            <h3 className="text-sm font-semibold text-text">Find me online</h3>
+            {profile.socials
+              .filter((social) => social.label !== "WhatsApp")
+              .map((social) => (
+                <a
+                  key={social.url}
+                  href={social.url}
+                  target={social.url.startsWith("http") ? "_blank" : undefined}
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-3 rounded-xl border border-border bg-surface-2 p-3 transition-all hover:border-accent/40"
+                >
+                  <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-surface text-accent">
+                    <Icon name={social.icon} size={17} />
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block text-sm font-medium text-text">{social.label}</span>
+                    <span className="block truncate text-xs text-text-muted">{social.handle}</span>
+                  </span>
+                </a>
+              ))}
+          </div>
+
+          <div className="space-y-4 lg:col-span-3">
+            <div>
+              <h3 className="text-lg font-semibold text-text">Get in touch directly</h3>
+              <p className="mt-1 text-sm leading-relaxed text-text-muted">
+                For roles, projects, technical collaborations or product enquiries, contact me
+                using either option below. These links open your email app or WhatsApp.
+              </p>
+            </div>
+
+            <a
+              href={emailHref}
+              className="flex items-center gap-4 rounded-2xl border border-border bg-surface-2 p-4 transition-colors hover:border-accent/50 hover:bg-accent-soft/30"
+            >
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-accent-soft text-accent">
+                <Icon name="Mail" size={20} />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-sm font-semibold text-text">Email me</span>
+                <span className="block break-all text-sm text-text-muted">{profile.email}</span>
+              </span>
+              <Icon name="ArrowUpRight" size={17} className="shrink-0 text-text-muted" />
+            </a>
+
+            {whatsapp && (
               <a
-                key={s.url}
-                href={s.url}
-                target={s.url.startsWith("http") ? "_blank" : undefined}
+                href={whatsapp.url}
+                target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-3 rounded-xl border border-border bg-surface-2 p-3 transition-all hover:border-accent/40"
+                className="flex items-center gap-4 rounded-2xl border border-border bg-surface-2 p-4 transition-colors hover:border-accent/50 hover:bg-accent-soft/30"
               >
-                <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-surface text-accent">
-                  <Icon name={s.icon} size={17} />
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-accent-soft text-accent">
+                  <Icon name="MessageCircle" size={20} />
                 </span>
-                <div className="min-w-0">
-                  <p className="text-sm font-medium text-text">{s.label}</p>
-                  <p className="truncate text-xs text-text-muted">{s.handle}</p>
-                </div>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-sm font-semibold text-text">Chat on WhatsApp</span>
+                  <span className="block text-sm text-text-muted">Open a direct WhatsApp conversation</span>
+                </span>
+                <Icon name="ArrowUpRight" size={17} className="shrink-0 text-text-muted" />
               </a>
-            ))}
+            )}
+
             <p className="flex items-center gap-1.5 pt-1 text-xs text-text-faint">
               <Icon name="Clock" size={13} />
               {profile.contact.responseTime}
             </p>
           </div>
-
-          <div className="lg:col-span-3">{chatConfigured ? <ChatSection /> : <DemoForm />}</div>
         </div>
       </div>
     </section>
-  );
-}
-
-/**
- * The no-backend fallback.
- *
- * Validates properly and then says exactly what happened: nothing was sent.
- * Three places carry that message  -  the comment on the submit path, the success
- * panel, and the caption under the button  -  and all three are load-bearing. If
- * this ever becomes a real form, they change together.
- */
-function DemoForm() {
-  const [form, setForm] = useState({ name: "", email: "", message: "" });
-  const [errors, setErrors] = useState<Errors>({});
-  const [sent, setSent] = useState(false);
-
-  const validate = (): Errors => {
-    const e: Errors = {};
-    if (!form.name.trim()) e.name = "Please enter your name.";
-    if (!form.email.trim()) e.email = "Please enter your email.";
-    else if (!EMAIL_RE.test(form.email.trim())) e.email = "Please enter a valid email address.";
-    if (!form.message.trim()) e.message = "Please enter a message.";
-    else if (form.message.trim().length < 10) e.message = "A little more detail helps (10+ characters).";
-    return e;
-  };
-
-  const onSubmit = (ev: React.FormEvent) => {
-    ev.preventDefault();
-    const e = validate();
-    setErrors(e);
-    if (Object.keys(e).length === 0) {
-      // DEMO ONLY  -  no backend. Nothing is actually sent.
-      setSent(true);
-    }
-  };
-
-  const update =
-    (field: keyof typeof form) =>
-    (ev: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-      setForm((f) => ({ ...f, [field]: ev.target.value }));
-      if (errors[field]) setErrors((prev) => ({ ...prev, [field]: undefined }));
-    };
-
-  return (
-    <AnimatePresence mode="wait">
-      {sent ? (
-        <motion.div
-          key="sent"
-          role="status"
-          initial={{ opacity: 0, scale: 0.96 }}
-          animate={{ opacity: 1, scale: 1 }}
-          className="flex h-full flex-col items-center justify-center rounded-2xl border border-success/30 bg-success-soft p-8 text-center"
-        >
-          <span className="flex h-12 w-12 items-center justify-center rounded-full bg-success/15 text-success">
-            <Icon name="CheckCircle2" size={26} />
-          </span>
-          <h3 className="mt-3 text-base font-semibold text-text">
-            Form validated  -  thanks, {form.name.split(" ")[0]}!
-          </h3>
-          <p className="mt-1 max-w-sm text-sm text-text-muted">
-            This is a front-end demo, so no message was actually sent. Wire this form to an
-            email service or API to make it live. For now, reach me through the links.
-          </p>
-          <button
-            type="button"
-            onClick={() => {
-              setSent(false);
-              setForm({ name: "", email: "", message: "" });
-            }}
-            className="mt-4 inline-flex items-center gap-1.5 rounded-full border border-border bg-surface px-4 py-2 text-sm font-medium text-text hover:bg-surface-2"
-          >
-            <Icon name="ArrowLeft" size={14} /> Send another
-          </button>
-        </motion.div>
-      ) : (
-        <motion.form
-          key="form"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          onSubmit={onSubmit}
-          noValidate
-          className="space-y-4"
-        >
-          <Field label="Name" htmlFor="c-name" error={errors.name}>
-            <input
-              id="c-name"
-              type="text"
-              value={form.name}
-              onChange={update("name")}
-              autoComplete="name"
-              aria-invalid={!!errors.name}
-              aria-describedby={errors.name ? "c-name-error" : undefined}
-              className={inputCls(!!errors.name)}
-              placeholder="Your name"
-            />
-          </Field>
-
-          <Field label="Email" htmlFor="c-email" error={errors.email}>
-            <input
-              id="c-email"
-              type="email"
-              value={form.email}
-              onChange={update("email")}
-              autoComplete="email"
-              aria-invalid={!!errors.email}
-              aria-describedby={errors.email ? "c-email-error" : undefined}
-              className={inputCls(!!errors.email)}
-              placeholder="you@example.com"
-            />
-          </Field>
-
-          <Field label="Message" htmlFor="c-message" error={errors.message}>
-            <textarea
-              id="c-message"
-              value={form.message}
-              onChange={update("message")}
-              rows={4}
-              aria-invalid={!!errors.message}
-              aria-describedby={errors.message ? "c-message-error" : undefined}
-              className={cn(inputCls(!!errors.message), "resize-none")}
-              placeholder="What would you like to build together?"
-            />
-          </Field>
-
-          <button
-            type="submit"
-            className="inline-flex w-full items-center justify-center gap-2 rounded-full accent-gradient px-5 py-3 text-sm font-semibold text-accent-contrast transition-opacity hover:opacity-90 active:scale-[0.99]"
-          >
-            <Icon name="Send" size={16} /> Send message
-          </button>
-          <p className="text-center text-xs text-text-faint">
-            Demo form  -  validates in the browser, no message is sent.
-          </p>
-        </motion.form>
-      )}
-    </AnimatePresence>
   );
 }
