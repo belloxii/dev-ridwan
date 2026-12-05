@@ -31,7 +31,7 @@ export const projects: Project[] = [
       { src: "/assets/shots/invo-2.png", alt: "INVO Technologies product portfolio", caption: "Product portfolio" },
       { src: "/assets/shots/invo-3.png", alt: "INVO Technologies services", caption: "Services" },
     ],
-    links: [{ label: "Visit INVO Technologies", url: "https://www.invo.com.ng/", icon: "Globe" }],
+    links: [{ label: "Visit INVO Technologies", url: "https://invoit.top/", icon: "Globe" }],
     tags: ["#INVO", "#Software", "#Nigeria"],
     featured: false,
   },
@@ -89,7 +89,7 @@ export const projects: Project[] = [
       { src: "/assets/shots/invo-data-2.png", alt: "Invo Data product benefits", caption: "Service benefits" },
       { src: "/assets/shots/invo-data-3.png", alt: "Invo Data reseller programme", caption: "Reseller programme" },
     ],
-    links: [{ label: "Visit Invo Data", url: "https://data.invo.com.ng/", icon: "ExternalLink" }],
+    links: [{ label: "Visit Invo Data", url: "https://data.invoit.top/", icon: "ExternalLink" }],
     tags: ["#InvoData", "#VTU", "#Nigeria"],
   },
   {
@@ -141,7 +141,7 @@ export const projects: Project[] = [
     results: [],
     lessons: [],
     gallery: [],
-    links: [{ label: "INVO Technologies", url: "https://www.invo.com.ng/", icon: "Globe" }],
+    links: [{ label: "INVO Technologies", url: "https://invoit.top/", icon: "Globe" }],
     tags: ["#InvoSchool", "#EdTech", "#Building"],
   },
   {
