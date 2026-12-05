@@ -82,10 +82,10 @@ export const projects: Project[] = [
     role: "Product owner and developer through INVO Technologies.",
     tech: ["Application development", "Question-based learning", "Git"],
     challenges: [],
-    results: ["Desktop version deployed for JAMB and WAEC practice."],
+    results: ["Web application deployed at https://invo-cbt.vercel.app/ for JAMB and WAEC practice."],
     lessons: [],
     gallery: [],
-    links: [],
+    links: [{ label: "Open Invo CBT", url: "https://invo-cbt.vercel.app/", icon: "ExternalLink" }],
     tags: ["#InvoCBT", "#JAMB", "#WAEC", "#EdTech"],
   },
   {
