@@ -27,7 +27,7 @@ export function PostsFeed({ onOpenProject }: { onOpenProject?: (slug: string) =>
       ))}
 
       <p className="py-6 text-center text-xs text-text-faint">
-        You&apos;re all caught up · Posts are sample content
+        More project notes and learning updates will appear here as I build and learn.
       </p>
     </div>
   );
