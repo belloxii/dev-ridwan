@@ -65,6 +65,30 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: "invo-cbt",
+    name: "Invo CBT",
+    tagline: "JAMB and WAEC practice through question-based learning.",
+    description:
+      "An examination practice application designed to help learners prepare for JAMB and WAEC through structured questions and practice workflows.",
+    category: ["Product", "Web App"],
+    status: "launched",
+    date: "2026",
+    cover: "/assets/ridwan-cover.svg",
+    coverAlt: "INVO CBT examination practice application",
+    problem:
+      "Learners preparing for major examinations need accessible ways to practise questions and build familiarity with exam-style assessments.",
+    solution:
+      "Invo CBT provides a focused JAMB and WAEC practice experience. The desktop version is deployed; this listing does not imply that every planned platform or feature is complete.",
+    role: "Product owner and developer through INVO Technologies.",
+    tech: ["Application development", "Question-based learning", "Git"],
+    challenges: [],
+    results: ["Desktop version deployed for JAMB and WAEC practice."],
+    lessons: [],
+    gallery: [],
+    links: [],
+    tags: ["#InvoCBT", "#JAMB", "#WAEC", "#EdTech"],
+  },
+  {
     slug: "invo-data",
     name: "Invo Data",
     tagline: "Mobile data, airtime and bill payments in one place.",
@@ -119,30 +143,6 @@ export const projects: Project[] = [
     ],
     links: [{ label: "Try SkillHub alpha", url: "https://skillhub-alpha.vercel.app/", icon: "ExternalLink" }],
     tags: ["#SkillHub", "#EdTech", "#Skills"],
-  },
-  {
-    slug: "invo-school",
-    name: "Invo School",
-    tagline: "A school management platform for connected school communities.",
-    description:
-      "An education technology product in development for school administrators, teachers, students and parents, bringing school operations and learning workflows into one platform.",
-    category: ["Product", "Web App", "AI"],
-    status: "building",
-    date: "2026",
-    cover: "/assets/ridwan-cover.svg",
-    coverAlt: "Abstract technology artwork for Invo School",
-    problem:
-      "Schools need connected tools for administration, communication, academic records and assessments without relying on disconnected manual processes.",
-    solution:
-      "Invo School is being developed around school administration and academic workflows. AI-assisted CBT marking is planned as a premium capability; it should not be treated as a completed feature until its end-to-end implementation is verified.",
-    role: "Founder and product builder through INVO Technologies.",
-    tech: ["React", "TypeScript", "Vite", "JavaScript"],
-    challenges: [],
-    results: [],
-    lessons: [],
-    gallery: [],
-    links: [{ label: "INVO Technologies", url: "https://www.invoit.top/", icon: "Globe" }],
-    tags: ["#InvoSchool", "#EdTech", "#Building"],
   },
   {
     slug: "ragup",
@@ -270,38 +270,6 @@ export const projects: Project[] = [
     gallery: [],
     links: [],
     tags: ["#VYRO", "#CreativeAI", "#Concept"],
-    featured: true,
-  },
-  {
-    slug: "trustreport",
-    name: "TrustReport",
-    tagline: "Community incident reporting built around evidence and verification.",
-    description:
-      "A functional proof of concept for privacy-aware community incident reporting, designed to make evidence, corroboration and review status visible.",
-    category: ["Product", "AI", "Web App"],
-    status: "building",
-    date: "2026",
-    cover: "/assets/ridwan-cover.svg",
-    coverAlt: "Abstract technology artwork for TrustReport",
-    problem:
-      "Community incident information can spread without enough evidence, structured location details or a transparent way to distinguish unverified reports from corroborated incidents.",
-    solution:
-      "TrustReport explores structured incident reporting, evidence capture, community corroboration, reviewer audit trails, privacy-aware reporting and a GIS map with safer-route guidance. Its AI pre-assessment uses Gemini when configured and a clearly identified heuristic fallback otherwise.",
-    role: "Product builder and full-stack implementer.",
-    tech: ["React 19", "TypeScript", "TanStack Start", "Tailwind CSS", "Google Gemini API", "GIS"],
-    challenges: [
-      "Making report credibility and verification status transparent instead of treating every submission as confirmed.",
-      "Protecting reporter privacy while keeping incident information useful.",
-      "Separating AI-assisted pre-assessment from human review and official verification.",
-    ],
-    results: [
-      "Functional hackathon proof of concept with structured reporting, corroboration, reviewer audit trails and GIS features.",
-      "Public source repository with implementation and technical limitations documented.",
-    ],
-    lessons: [],
-    gallery: [],
-    links: [{ label: "View TrustReport on GitHub", url: "https://github.com/belloxii/trustreport", icon: "Github" }],
-    tags: ["#TrustReport", "#CivicTech", "#AI", "#InformationYouCanTrust"],
     featured: true,
   },
 ];
