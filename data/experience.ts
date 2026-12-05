@@ -18,14 +18,14 @@ export const experience: ExperienceEntry[] = [
     sample: false,
   },
   {
-    organization: "Talent Nation  -  Learn@Earn Fellowship",
-    role: "AI-Native Full-Stack Engineering Fellow",
-    period: "2026  -  Present",
+    organization: "Talent Nation - Learn2Earn",
+    role: "Full-Stack Software Developer Track Applicant",
+    period: "2026",
     type: "learning",
     description:
-      "Developing practical full-stack and AI engineering capability through structured learning, coding exercises, technical assessments and project-based work.",
+      "Pursuing the Talent Nation - Learn2Earn programme and completed the technical assessment for its Full-Stack Software Developer track. Continuing to strengthen full-stack development and applied AI skills through practical projects.",
     achievements: [
-      "Completed the five-tier Digital Translator Python mission, covering instruction writing, an ATM algorithm, calculator input-processing-output, data types and digital representation, and online-store architecture.",
+      "Completed the programme technical assessment covering algorithms, artificial intelligence, generative AI, machine learning and critical thinking.",
       "Strengthening Python programming, problem-solving, LLM integrations and applied AI through hands-on work.",
     ],
     skills: ["Python", "JavaScript", "TypeScript", "AI engineering", "LLM APIs", "Problem solving", "Git"],
