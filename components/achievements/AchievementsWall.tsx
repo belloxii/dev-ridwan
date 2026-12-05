@@ -24,8 +24,7 @@ export function AchievementsWall() {
       <div className="flex items-start gap-2 rounded-xl border border-border bg-surface-2 px-4 py-3 text-xs text-text-muted">
         <Icon name="Circle" size={13} className="mt-0.5 shrink-0 text-accent" />
         <p>
-          Items marked <span className="font-medium text-text">sample</span> are placeholders. No real awards,
-          programs, or certifications are claimed  -  swap these for genuine achievements.
+          This section highlights verified programme milestones and credentials. Application and assessment status are labelled clearly and are not presented as awards or appointments.
         </p>
       </div>
 
