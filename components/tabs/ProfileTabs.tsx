@@ -13,11 +13,28 @@ export function ProfileTabs({
   onChange: (id: string) => void;
 }) {
   const listRef = useRef<HTMLDivElement>(null);
+  const rootRef = useRef<HTMLDivElement>(null);
+  const previousActive = useRef<string | null>(null);
 
-  // Keep the active tab visible when it changes (esp. on mobile scroll).
+  // Keep the active tab visible horizontally without scrollIntoView moving
+  // the whole document. When the selected section changes, bring the sticky
+  // tab bar back below the fixed 64px site header.
   useEffect(() => {
-    const el = listRef.current?.querySelector<HTMLElement>(`[data-tab="${active}"]`);
-    el?.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+    const list = listRef.current;
+    const el = list?.querySelector<HTMLElement>(`[data-tab="${active}"]`);
+    if (list && el) {
+      const targetLeft = el.offsetLeft - (list.clientWidth - el.clientWidth) / 2;
+      list.scrollTo({ left: Math.max(0, targetLeft), behavior: "smooth" });
+    }
+
+    if (previousActive.current !== null && previousActive.current !== active) {
+      const root = rootRef.current;
+      if (root) {
+        const top = root.getBoundingClientRect().top + window.scrollY - 64;
+        window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+      }
+    }
+    previousActive.current = active;
   }, [active]);
 
   const onKeyDown = (e: React.KeyboardEvent) => {
@@ -32,7 +49,7 @@ export function ProfileTabs({
   };
 
   return (
-    <div className="sticky top-16 z-30 -mx-4 border-b border-border bg-bg/85 px-4 backdrop-blur-md sm:mx-0 sm:rounded-2xl sm:border sm:px-2">
+    <div ref={rootRef} id="profile-tabs" className="sticky top-16 z-30 -mx-4 border-b border-border bg-bg/85 px-4 backdrop-blur-md sm:mx-0 sm:rounded-2xl sm:border sm:px-2">
       <div
         ref={listRef}
         role="tablist"
