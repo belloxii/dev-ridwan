@@ -33,6 +33,12 @@ export const skills: SkillCluster[] = [
     skills: ["Git", "GitHub", "Linux", "AWS EC2", "Vercel", "Nginx", "Docker Compose", "CI/CD"],
   },
   {
+    name: "Professional & interpersonal strengths",
+    icon: "Handshake",
+    description: "People-centred ways of working that support thoughtful product development and effective collaboration.",
+    skills: ["User-centred thinking", "Empathy and active listening", "Problem-solving", "Analytical thinking", "Critical thinking", "Communication", "Stakeholder collaboration", "Adaptability", "Ownership", "Continuous learning"],
+  },
+  {
     name: "Product engineering",
     icon: "Layers",
     description: "Turning requirements into maintainable software products.",
